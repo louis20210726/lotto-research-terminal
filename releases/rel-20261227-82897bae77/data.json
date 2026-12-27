@@ -2,8 +2,10 @@
   "modelVersion": "v5-rebuild-1.0",
   "simulationOnlyNotice": "本網站僅供台灣彩券歷史資料統計與確定性演算法模擬研究，嚴禁實際購彩、付費或承諾中獎。",
   "environmentNotices": [
-    "歷史獎號共 10,542 期，經 pilio.idv.tw、oomao/Lottery_Taiwan（交叉核對 1,957 期）與 lotto-8.com（抽核 169 期）多方比對，衝突數 0。",
-    "台彩官方每注獎金 API 於目前主機受 HiNetCDN HTTP 403 限制（未繞過）；依第 02.1 節規則，無法核對之每注獎金維持留空待核，不捏造損益與 ROI。"
+    "威力彩 官方 API 採集受阻（HTTP 403），未繞過限制。",
+    "大樂透 官方 API 採集受阻（HTTP 403），未繞過限制。",
+    "今彩539 官方 API 採集受阻（HTTP 403），未繞過限制。",
+    "已改採公開二手來源交叉核實備援（pilio + oomao + lotto-8，新增 0 期，0 衝突）；官方每注獎金待核。"
   ],
   "cards": {
     "0": {
@@ -39,7 +41,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-27T09:53:03.053Z",
+          "latestBatchAtUtc": "2026-12-27T13:01:18.819Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckMismatches": 0,
@@ -1560,7 +1562,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-27T09:53:03.053Z",
+          "latestBatchAtUtc": "2026-12-27T13:01:18.819Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckMismatches": 0,
@@ -3144,7 +3146,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-27T09:56:09.676Z",
+          "latestBatchAtUtc": "2026-12-27T13:01:18.819Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckMismatches": 0,
@@ -4447,7 +4449,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-27T09:53:03.053Z",
+          "latestBatchAtUtc": "2026-12-27T13:01:18.819Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckMismatches": 0,
@@ -5091,7 +5093,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-27T09:53:03.053Z",
+          "latestBatchAtUtc": "2026-12-27T13:01:18.819Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckMismatches": 0,
@@ -5765,7 +5767,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-27T09:56:09.676Z",
+          "latestBatchAtUtc": "2026-12-27T13:01:18.819Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckMismatches": 0,
