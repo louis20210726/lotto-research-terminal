@@ -666,6 +666,25 @@ document.addEventListener('input', (e) => {
 
 loadInitialData();
 
+let lastSyncAt = Date.now();
+function refreshIfNewRelease() {
+  if (Date.now() - lastSyncAt < 30000) return;
+  lastSyncAt = Date.now();
+  fetchJson('manifest.json')
+    .then((latest) => {
+      if (!state.manifest || latest.releaseId !== state.manifest.releaseId || latest.contentDigest !== state.manifest.contentDigest) {
+        loadInitialData();
+      }
+    })
+    .catch(() => {});
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') refreshIfNewRelease();
+});
+window.addEventListener('pageshow', (e) => {
+  if (e.persisted) refreshIfNewRelease();
+});
+
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
