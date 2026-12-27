@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>樂透研究室</title>
-  <meta name="theme-color" content="#0f766e" />
+  <meta name="theme-color" content="#0f766e" id="meta-theme-color" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="樂透研究" />
@@ -17,20 +17,37 @@
 <body>
   <div class="app-shell">
     <header class="top-header">
-      <h1>樂透研究室</h1>
-      <nav class="tab-nav" role="tablist" aria-label="分頁">
-        <button type="button" role="tab" id="tab-btn-picks" class="tab-btn is-active" aria-selected="true" aria-controls="panel-picks" data-tab="picks">選號</button>
-        <button type="button" role="tab" id="tab-btn-wall" class="tab-btn" aria-selected="false" aria-controls="panel-wall" data-tab="wall">檢討牆</button>
-        <button type="button" role="tab" id="tab-btn-lab" class="tab-btn" aria-selected="false" aria-controls="panel-lab" data-tab="lab">驗證</button>
-        <button type="button" role="tab" id="tab-btn-history" class="tab-btn" aria-selected="false" aria-controls="panel-history" data-tab="history">歷史</button>
+      <div class="header-row">
+        <div class="brand-wrap">
+          <h1>樂透研究室</h1>
+          <span class="ver-pill mono">V8</span>
+        </div>
+        <div class="header-tools">
+          <span id="last-updated-tag" class="updated-tag mono" title="台北時間最後更新">—</span>
+          <button type="button" id="theme-toggle-btn" class="icon-btn" aria-label="切換深色模式" title="深淺色切換">☾</button>
+        </div>
+      </div>
+
+      <div class="game-filter-bar" role="group" aria-label="彩種切換">
+        <button type="button" class="gf-btn is-active" data-action="global-game" data-game="all">全部</button>
+        <button type="button" class="gf-btn" data-action="global-game" data-game="0">威力彩</button>
+        <button type="button" class="gf-btn" data-action="global-game" data-game="1">大樂透</button>
+        <button type="button" class="gf-btn" data-action="global-game" data-game="2">今彩539</button>
+      </div>
+
+      <nav class="quick-nav" aria-label="快速導覽">
+        <button type="button" class="qnav-btn is-active" data-action="jump-sec" data-target="sec-picks">選號</button>
+        <button type="button" class="qnav-btn" data-action="jump-sec" data-target="sec-perf">績效</button>
+        <button type="button" class="qnav-btn" data-action="jump-sec" data-target="sec-wall">檢討</button>
+        <button type="button" class="qnav-btn" data-action="jump-sec" data-target="sec-charts">曲線</button>
+        <button type="button" class="qnav-btn" data-action="jump-sec" data-target="sec-models">模型</button>
+        <button type="button" class="qnav-btn" data-action="jump-sec" data-target="sec-rules">規律</button>
+        <button type="button" class="qnav-btn" data-action="jump-sec" data-target="sec-history">歷史</button>
       </nav>
     </header>
 
-    <main class="main-content">
-      <section id="panel-picks" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-picks"></section>
-      <section id="panel-wall" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-wall" hidden></section>
-      <section id="panel-lab" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-lab" hidden></section>
-      <section id="panel-history" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-history" hidden></section>
+    <main id="terminal-root" class="terminal-main">
+      <div class="card"><div class="empty-state">載入量化研究資料中…</div></div>
     </main>
   </div>
   <script type="module" src="./app.js"></script>
