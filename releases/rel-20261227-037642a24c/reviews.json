@@ -1,0 +1,349 @@
+{
+  "overallFinancials": {
+    "lockedTheoreticalCost": 400,
+    "settleableCost": 0,
+    "totalReturn": 0,
+    "netTotal": null,
+    "roiPct": null,
+    "settledCount": 0,
+    "pendingPayoutCount": 0,
+    "awaitingDrawCount": 3,
+    "profitablePeriods": 0,
+    "maxDrawdown": 0,
+    "maxLosingStreak": 0,
+    "meanNet": null,
+    "medianNet": null,
+    "maxSingleReturn": 0,
+    "topPrizeSharePct": null,
+    "cumulativeSeries": []
+  },
+  "perGameRecent30": {
+    "0": {
+      "n": 0,
+      "statusLabel": "等待首次開獎",
+      "groupA": {
+        "wins": 0,
+        "n": 0,
+        "rate": null,
+        "avgMainHits": null,
+        "diffVsFairPctPts": null
+      },
+      "groupB": {
+        "wins": 0,
+        "n": 0,
+        "rate": null,
+        "avgMainHits": null,
+        "diffVsFairPctPts": null
+      },
+      "either": {
+        "wins": 0,
+        "bothWins": 0,
+        "n": 0,
+        "rate": null,
+        "diffVsFairPctPts": null
+      },
+      "zone2HitsA": 0,
+      "zone2HitsB": 0,
+      "financials": {
+        "lockedTheoreticalCost": 0,
+        "settleableCost": 0,
+        "totalReturn": 0,
+        "netTotal": null,
+        "roiPct": null,
+        "settledCount": 0,
+        "pendingPayoutCount": 0,
+        "awaitingDrawCount": 0,
+        "profitablePeriods": 0,
+        "maxDrawdown": 0,
+        "maxLosingStreak": 0,
+        "meanNet": null,
+        "medianNet": null,
+        "maxSingleReturn": 0,
+        "topPrizeSharePct": null,
+        "cumulativeSeries": []
+      }
+    },
+    "1": {
+      "n": 0,
+      "statusLabel": "等待首次開獎",
+      "groupA": {
+        "wins": 0,
+        "n": 0,
+        "rate": null,
+        "avgMainHits": null,
+        "diffVsFairPctPts": null
+      },
+      "groupB": {
+        "wins": 0,
+        "n": 0,
+        "rate": null,
+        "avgMainHits": null,
+        "diffVsFairPctPts": null
+      },
+      "either": {
+        "wins": 0,
+        "bothWins": 0,
+        "n": 0,
+        "rate": null,
+        "diffVsFairPctPts": null
+      },
+      "zone2HitsA": 0,
+      "zone2HitsB": 0,
+      "financials": {
+        "lockedTheoreticalCost": 0,
+        "settleableCost": 0,
+        "totalReturn": 0,
+        "netTotal": null,
+        "roiPct": null,
+        "settledCount": 0,
+        "pendingPayoutCount": 0,
+        "awaitingDrawCount": 0,
+        "profitablePeriods": 0,
+        "maxDrawdown": 0,
+        "maxLosingStreak": 0,
+        "meanNet": null,
+        "medianNet": null,
+        "maxSingleReturn": 0,
+        "topPrizeSharePct": null,
+        "cumulativeSeries": []
+      }
+    },
+    "2": {
+      "n": 0,
+      "statusLabel": "等待首次開獎",
+      "groupA": {
+        "wins": 0,
+        "n": 0,
+        "rate": null,
+        "avgMainHits": null,
+        "diffVsFairPctPts": null
+      },
+      "groupB": {
+        "wins": 0,
+        "n": 0,
+        "rate": null,
+        "avgMainHits": null,
+        "diffVsFairPctPts": null
+      },
+      "either": {
+        "wins": 0,
+        "bothWins": 0,
+        "n": 0,
+        "rate": null,
+        "diffVsFairPctPts": null
+      },
+      "zone2HitsA": 0,
+      "zone2HitsB": 0,
+      "financials": {
+        "lockedTheoreticalCost": 0,
+        "settleableCost": 0,
+        "totalReturn": 0,
+        "netTotal": null,
+        "roiPct": null,
+        "settledCount": 0,
+        "pendingPayoutCount": 0,
+        "awaitingDrawCount": 0,
+        "profitablePeriods": 0,
+        "maxDrawdown": 0,
+        "maxLosingStreak": 0,
+        "meanNet": null,
+        "medianNet": null,
+        "maxSingleReturn": 0,
+        "topPrizeSharePct": null,
+        "cumulativeSeries": []
+      }
+    }
+  },
+  "cards": [
+    {
+      "lockId": "lock_g0_55feeff1420e8498",
+      "gameId": 0,
+      "gameCode": "super638",
+      "gameName": "威力彩",
+      "targetPeriod": "115000104",
+      "scheduledDate": "2026-12-28",
+      "actualDrawDate": null,
+      "lockAtTaipei": "2026-12-27T17:56:50+08:00",
+      "throughDate": "2026-12-24",
+      "historyN": 1975,
+      "activeMethod": 0,
+      "selectedSource": "base_0",
+      "ruleMeta": null,
+      "pairA": {
+        "main": [
+          3,
+          4,
+          23,
+          26,
+          37,
+          38
+        ],
+        "zone2": 4
+      },
+      "pairB": {
+        "main": [
+          6,
+          7,
+          14,
+          24,
+          31,
+          35
+        ],
+        "zone2": 5
+      },
+      "confidenceA": {
+        "win": 30,
+        "n": 335,
+        "lower": 0.06344852603474811,
+        "value": 6.344852603474811,
+        "source": "recent_history_backtest"
+      },
+      "confidenceB": {
+        "win": 50,
+        "n": 335,
+        "lower": 0.1150810300560707,
+        "value": 11.50810300560707,
+        "source": "recent_history_backtest"
+      },
+      "weightsMain": [
+        0.328881469115192,
+        0.34724540901502504,
+        0.32387312186978295
+      ],
+      "weightsZone2": [
+        0.3805970149253731,
+        0.30597014925373134,
+        0.31343283582089554
+      ],
+      "snapshotSha256": "e91e5d5147ab0ddb89eeea9b00050735666a3068b1db2569569be9397cb920c3",
+      "lifecycleState": "pre_locked",
+      "wallGroup": "awaiting_draw",
+      "result": null,
+      "amounts": null,
+      "reviewSummary": null,
+      "reviewFacts": null
+    },
+    {
+      "lockId": "lock_g1_f6fae3bdc501d75a",
+      "gameId": 1,
+      "gameCode": "lotto649",
+      "gameName": "大樂透",
+      "targetPeriod": "115000118",
+      "scheduledDate": "2026-12-29",
+      "actualDrawDate": null,
+      "lockAtTaipei": "2026-12-27T17:56:50+08:00",
+      "throughDate": "2026-12-25",
+      "historyN": 2511,
+      "activeMethod": 0,
+      "selectedSource": "base_0",
+      "ruleMeta": null,
+      "pairA": {
+        "main": [
+          2,
+          8,
+          11,
+          15,
+          23,
+          36
+        ]
+      },
+      "pairB": {
+        "main": [
+          1,
+          26,
+          32,
+          34,
+          35,
+          41
+        ]
+      },
+      "confidenceA": {
+        "win": 10,
+        "n": 443,
+        "lower": 0.012306720697069548,
+        "value": 1.2306720697069549,
+        "source": "recent_history_backtest"
+      },
+      "confidenceB": {
+        "win": 13,
+        "n": 443,
+        "lower": 0.017228381768698293,
+        "value": 1.7228381768698293,
+        "source": "recent_history_backtest"
+      },
+      "weightsMain": [
+        0.33064516129032256,
+        0.3467741935483871,
+        0.3225806451612903
+      ],
+      "weightsZone2": null,
+      "snapshotSha256": "eeb682e469eb9029eb51596ace3018bf9b1afcd73c2af1b1f3bd041d53baeaf8",
+      "lifecycleState": "pre_locked",
+      "wallGroup": "awaiting_draw",
+      "result": null,
+      "amounts": null,
+      "reviewSummary": null,
+      "reviewFacts": null
+    },
+    {
+      "lockId": "lock_g2_7f2fb9ae48a854cf",
+      "gameId": 2,
+      "gameCode": "daily539",
+      "gameName": "今彩539",
+      "targetPeriod": "115000313",
+      "scheduledDate": "2026-12-28",
+      "actualDrawDate": null,
+      "lockAtTaipei": "2026-12-27T17:56:50+08:00",
+      "throughDate": "2026-12-26",
+      "historyN": 6056,
+      "activeMethod": 0,
+      "selectedSource": "base_0",
+      "ruleMeta": null,
+      "pairA": {
+        "main": [
+          5,
+          8,
+          17,
+          20,
+          38
+        ]
+      },
+      "pairB": {
+        "main": [
+          9,
+          12,
+          14,
+          35,
+          39
+        ]
+      },
+      "confidenceA": {
+        "win": 117,
+        "n": 1152,
+        "lower": 0.08542199622826922,
+        "value": 8.542199622826923,
+        "source": "recent_history_backtest"
+      },
+      "confidenceB": {
+        "win": 133,
+        "n": 1152,
+        "lower": 0.09826220562523245,
+        "value": 9.826220562523245,
+        "source": "recent_history_backtest"
+      },
+      "weightsMain": [
+        0.3399122807017544,
+        0.34868421052631576,
+        0.31140350877192985
+      ],
+      "weightsZone2": null,
+      "snapshotSha256": "0bcd96e88fedf75662485eae5240beabec0f43e91e620872f8de9a2fe7085e7f",
+      "lifecycleState": "pre_locked",
+      "wallGroup": "awaiting_draw",
+      "result": null,
+      "amounts": null,
+      "reviewSummary": null,
+      "reviewFacts": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>樂透研究室</title>
+  <meta name="theme-color" content="#0f766e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="樂透研究" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-header">
+      <h1>樂透研究室</h1>
+      <nav class="tab-nav" role="tablist" aria-label="分頁">
+        <button type="button" role="tab" id="tab-btn-picks" class="tab-btn is-active" aria-selected="true" aria-controls="panel-picks" data-tab="picks">選號</button>
+        <button type="button" role="tab" id="tab-btn-wall" class="tab-btn" aria-selected="false" aria-controls="panel-wall" data-tab="wall">檢討牆</button>
+        <button type="button" role="tab" id="tab-btn-lab" class="tab-btn" aria-selected="false" aria-controls="panel-lab" data-tab="lab">驗證</button>
+        <button type="button" role="tab" id="tab-btn-history" class="tab-btn" aria-selected="false" aria-controls="panel-history" data-tab="history">歷史</button>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <section id="panel-picks" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-picks"></section>
+      <section id="panel-wall" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-wall" hidden></section>
+      <section id="panel-lab" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-lab" hidden></section>
+      <section id="panel-history" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-history" hidden></section>
+    </main>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

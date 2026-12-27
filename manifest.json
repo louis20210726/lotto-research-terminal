@@ -1,0 +1,29 @@
+{
+  "releaseId": "rel-20261227-037642a24c",
+  "contentDigest": "037642a24cef2d88131a2c7adea65601a9eebc06138e248eff49edb9c25152a8",
+  "publishedAtTaipei": "2026-12-27T19:04:09+08:00",
+  "publishedAtUtc": "2026-12-27T11:04:09.843Z",
+  "modelVersion": "v5-rebuild-1.0",
+  "basePath": "./releases/rel-20261227-037642a24c",
+  "files": {
+    "data": "releases/rel-20261227-037642a24c/data.json",
+    "lab": "releases/rel-20261227-037642a24c/lab.json",
+    "reviews": "releases/rel-20261227-037642a24c/reviews.json",
+    "history": {
+      "0": "releases/rel-20261227-037642a24c/draws-0.json",
+      "1": "releases/rel-20261227-037642a24c/draws-1.json",
+      "2": "releases/rel-20261227-037642a24c/draws-2.json"
+    }
+  },
+  "cutoffs": {
+    "0": "2026-12-24",
+    "1": "2026-12-25",
+    "2": "2026-12-26"
+  },
+  "drawCounts": {
+    "0": 1975,
+    "1": 2511,
+    "2": 6056
+  },
+  "reviewCount": 3
+}
