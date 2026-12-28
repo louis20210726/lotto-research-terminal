@@ -719,7 +719,7 @@ function renderChartsSection() {
 }
 
 // =========================================================================
-// 7. M01–M15 模型有效性排行榜 & Champion-Challenger 自主治理
+// 7. M01–M17 模型有效性排行榜 & Champion-Challenger 自主治理
 // =========================================================================
 function renderModelsSection() {
   if (!state.v8 || !state.v8.computed) return '';
@@ -727,6 +727,8 @@ function renderModelsSection() {
   const v8m = state.v8.models;
   const gMod = v8m.games[gid];
   const byId = new Map(gMod.models.map((m) => [m.id, m]));
+  const totalModelCount = v8m.totalModelsPerGame * 3;
+  const nonBaseModelCount = (v8m.totalModelsPerGame - 1) * 3;
 
   const rowsHtml = gMod.leaderboard.map((row) => {
     const key = `${gid}-${row.id}`;
@@ -736,9 +738,9 @@ function renderModelsSection() {
       ? '<span class="status-chip ok">現行</span>'
       : '<span class="status-chip muted">研究</span>';
     const detailRow = isOpen && full
-      ? `<tr class="hyp-detail-row"><td colspan="10">
+      ? `<tr class="hyp-detail-row"><td colspan="11">
           <div><strong>${esc(full.id)} ${esc(full.name)}</strong>（${esc(full.family)}）· ${esc(full.valWindow)}</div>
-          <div class="mono">5階段命中率: ${full.stages5.map((s) => `S${s.stage}:${s.ratePct}%`).join(' | ')} · 配對勝M01: ${full.pairedVsM01.diff >= 0 ? '+' : ''}${full.pairedVsM01.diff} (p=${full.pairedVsM01.pValue}) · OOS E=${full.oosEValue}</div>
+          <div class="mono">5階段命中率: ${full.stages5.map((s) => `S${s.stage}:${s.ratePct}%`).join(' | ')} · 配對勝M01: ${full.pairedVsM01.diff >= 0 ? '+' : ''}${full.pairedVsM01.diff} (p=${full.pairedVsM01.pValue}) · OOS E=${full.oosEValue} · 防平分=${full.avgAntiPopScore ?? '—'}</div>
           <div class="mono">固定獎級模擬: 投入 ${fmtMoney(full.statutoryFixedTierSim.invested)} / 回收 ${fmtMoney(full.statutoryFixedTierSim.fixedReturn)} / 淨額 ${fmtSignedMoney(full.statutoryFixedTierSim.net)} / 最大回撤 ${fmtMoney(full.statutoryFixedTierSim.maxDrawdown)} / 最長連未中 ${full.statutoryFixedTierSim.maxLosingStreak}期 / 高獎待核 ${full.statutoryFixedTierSim.unverifiableHighTierPeriods}期</div>
           <div>7閘門(${full.promotionGates.passedCount}/7): OOS勝基準=${full.promotionGates.oosBeatsBase ? '✓' : '✗'} · 多重校正=${full.promotionGates.multipleTestingPassed ? '✓' : '✗'} · 5階穩定=${full.promotionGates.stableAcross5Stages ? '✓' : '✗'} · 前瞻滿百=${full.promotionGates.forwardVerified ? '✓' : '✗'} · 零洩漏=${full.promotionGates.noLeakage ? '✓' : '✗'} · 除Top3正=${full.promotionGates.notDependentOnTop3 ? '✓' : '✗'} · 經濟ROI正=${full.promotionGates.positiveEconomicRoi ? '✓' : '✗'}</div>
         </td></tr>`
@@ -753,6 +755,7 @@ function renderModelsSection() {
         <td class="num ${pnlCls(row.brierSkillScore)}">${row.brierSkillScore >= 0 ? '+' : ''}${row.brierSkillScore.toFixed(4)}</td>
         <td class="num">${row.logLoss.toFixed(4)}</td>
         <td class="num">${row.ece.toFixed(4)}</td>
+        <td class="num">${row.avgAntiPopScore != null ? row.avgAntiPopScore.toFixed(1) : '—'}</td>
         <td class="num ${pnlCls(row.fixedRoiPct)}">${row.fixedRoiPct != null ? `${row.fixedRoiPct.toFixed(1)}%` : '—'}</td>
         <td>${badge} ${row.gatesPassed}/7</td>
       </tr>${detailRow}`;
@@ -766,15 +769,15 @@ function renderModelsSection() {
     <section id="sec-models" class="term-sec">
       <div class="card">
         <div class="sec-bar">
-          <h2 class="sec-title">M01–M15 模型有效性排行榜</h2>
+          <h2 class="sec-title">M01–M${v8m.totalModelsPerGame} 模型有效性排行榜</h2>
           ${gameSelHtml}
         </div>
         <div class="kpi-strip">
           <div class="kpi-box"><div class="kpi-label">回測總期數</div><div class="kpi-val mono">${v8m.totalBacktestPeriods.toLocaleString('en-US')}</div></div>
           <div class="kpi-box"><div class="kpi-label">理論任一中</div><div class="kpi-val mono">${gMod.eitherTheoPct.toFixed(2)}%</div></div>
           <div class="kpi-box"><div class="kpi-label">洩漏測試</div><div class="kpi-val pos">${v8m.allLeakagePassed ? '全通過' : '異常'}</div></div>
-          <div class="kpi-box"><div class="kpi-label">通過7閘門</div><div class="kpi-val mono">${v8m.totalModelsPassingAllGates} / 45</div></div>
-          <div class="kpi-box"><div class="kpi-label">BSS &gt; 0 模型</div><div class="kpi-val mono">${v8m.bssBeatZeroCount} / 42</div></div>
+          <div class="kpi-box"><div class="kpi-label">通過7閘門</div><div class="kpi-val mono">${v8m.totalModelsPassingAllGates} / ${totalModelCount}</div></div>
+          <div class="kpi-box"><div class="kpi-label">BSS &gt; 0 模型</div><div class="kpi-val mono">${v8m.bssBeatZeroCount} / ${nonBaseModelCount}</div></div>
           <div class="kpi-box"><div class="kpi-label">現行模型</div><div class="kpi-val mono">M03</div></div>
         </div>
         <div class="table-wrap">
@@ -783,7 +786,7 @@ function renderModelsSection() {
               <tr>
                 <th class="num">#</th><th>模型（點擊展開）</th><th class="num">OOS%</th><th class="num">均碼</th>
                 <th class="num">Brier</th><th class="num">BSS</th><th class="num">LogL</th><th class="num">ECE</th>
-                <th class="num">固定ROI</th><th>治理</th>
+                <th class="num">防平分</th><th class="num">固定ROI</th><th>治理</th>
               </tr>
             </thead>
             <tbody>${rowsHtml}</tbody>
@@ -799,13 +802,14 @@ function renderModelsSection() {
 }
 
 // =========================================================================
-// 8. 56 項數學規律研究驗證 & 第 08 章多目標組合覆蓋（研究明細預設收合）
+// 8. 72 項數學與物理開獎機規律驗證 & 第 08 章多目標組合覆蓋（研究明細預設收合）
 // =========================================================================
 function renderRulesSection() {
   if (!state.v8 || !state.v8.computed) return '';
   const v8h = state.v8.hypotheses;
   const gid = activeSingleGame('ruleGameId');
   const gHyp = v8h.games[gid];
+  const perGameCnt = v8h.hypothesesPerGame || gHyp.hypotheses.length;
 
   const covRows = [0, 1, 2].map((id) => {
     const cv = v8h.games[id].coverageOptimization;
@@ -851,7 +855,7 @@ function renderRulesSection() {
       <div class="fold-body">
         <div class="btn-row" style="margin-bottom:6px">
           ${state.globalGame === 'all' ? [0, 1, 2].map((id) => `<button type="button" class="btn-sm ${gid === id ? 'is-active' : ''}" data-action="rule-game" data-game="${id}">${esc(GAME_NAMES[id])}</button>`).join('') : ''}
-          ${['all', 'A', 'B', 'C', 'D'].map((grp) => `<button type="button" class="btn-sm ${state.ruleGroup === grp ? 'is-active' : ''}" data-action="rule-group" data-group="${grp}">${grp === 'all' ? '全56' : `${grp}類`}</button>`).join('')}
+          ${['all', 'A', 'B', 'C', 'D', 'E'].map((grp) => `<button type="button" class="btn-sm ${state.ruleGroup === grp ? 'is-active' : ''}" data-action="rule-group" data-group="${grp}">${grp === 'all' ? `全${perGameCnt}` : grp === 'E' ? 'E物理' : `${grp}類`}</button>`).join('')}
         </div>
         <div class="table-wrap">
           <table>
@@ -870,7 +874,7 @@ function renderRulesSection() {
             <h2 class="sec-title">規律驗證與組合覆蓋 (0/${v8h.familySize})</h2>
             <span class="sec-meta mono">Holm ${v8h.holmSignificantCount}/${v8h.familySize} · FDR ${v8h.bhFdrExploratoryCount}/${v8h.familySize} · 採用 ${v8h.adoptedCount}</span>
           </div>
-          <button type="button" class="btn-sm ${state.showRulesList ? 'is-active' : ''}" data-action="toggle-rules-list">${state.showRulesList ? '收合56項' : '展開56項'}</button>
+          <button type="button" class="btn-sm ${state.showRulesList ? 'is-active' : ''}" data-action="toggle-rules-list">${state.showRulesList ? `收合${perGameCnt}項` : `展開${perGameCnt}項`}</button>
         </div>
         <div class="table-wrap" style="margin-top:6px">
           <table>
