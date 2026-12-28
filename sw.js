@@ -1,5 +1,5 @@
 // 樂透研究室 Service Worker：網路優先（Network-First）＋ 離線快取回退
-const CACHE_NAME = 'lotto-research-pwa-v2';
+const CACHE_NAME = 'lotto-research-pwa-v3';
 const APP_SHELL = [
   './',
   './index.html',

@@ -298,6 +298,39 @@ function renderPicksSection() {
       </article>`;
   }).join('');
 
+  const latestDrawnCards = (state.reviews?.cards || [])
+    .filter((c) => c.result != null && (state.globalGame === 'all' || String(c.gameId) === state.globalGame))
+    .slice(0, 3);
+
+  const statutoryRefAmount = (gid, tierKey) => {
+    const map = {
+      0: { third: 150000, fourth: 20000, fifth: 4000, sixth: 800, seventh: 400, eighth: 200, ninth: 100, normal: 100 },
+      1: { fifth: 2000, sixth: 1000, seventh: 400, normal: 400 },
+      2: { second: 20000, third: 300, fourth: 50 },
+    };
+    return map[gid]?.[tierKey] ?? null;
+  };
+
+  const flashHtml = latestDrawnCards.length > 0
+    ? `<div class="flash-strip">${latestDrawnCards.map((c) => {
+        const res = c.result;
+        const amt = c.amounts;
+        const winParts = [];
+        if (res.groupA?.won) winParts.push(`A${res.groupA.tier?.name || '中'}`);
+        if (res.groupB?.won) winParts.push(`B${res.groupB.tier?.name || '中'}`);
+        const badgeTxt = res.eitherWon
+          ? `${winParts.join('+')}·${amt?.fullyPriced ? fmtSignedMoney(amt.netAmount) : '待核'}`
+          : `未中 ${fmtSignedMoney(amt?.netAmount)}`;
+        const badgeCls = res.eitherWon ? 'ok' : 'muted';
+        return `<button type="button" class="flash-item" data-action="jump-review" data-lock="${esc(c.lockId)}">
+          <span class="game-badge g${c.gameId}">${esc(c.gameName)}</span>
+          <span class="mono">${esc(c.targetPeriod)}</span>
+          <span class="date-inline mono">${fmtShortDate(c.actualDrawDate || c.scheduledDate)}</span>
+          <span class="status-chip ${badgeCls}" style="margin-left:auto">${esc(badgeTxt)}</span>
+        </button>`;
+      }).join('')}</div>`
+    : '';
+
   return `
     <section id="sec-picks" class="term-sec">
       <div class="sec-bar">
@@ -305,6 +338,7 @@ function renderPicksSection() {
         <span class="sec-meta mono">每期 2 組 · 零重疊確定性鎖單</span>
       </div>
       <div class="grid-cards">${cardsHtml}</div>
+      ${flashHtml}
     </section>`;
 }
 
@@ -386,20 +420,36 @@ function renderPerfSection() {
 }
 
 // =========================================================================
-// 5. 最新開獎及自動對獎檢討牆（逐期展開 7 問檢討）
+// 5. 最新開獎及自動對獎檢討牆（逐期展開 7 問檢討，已開獎優先置頂）
 // =========================================================================
 function renderWallSection() {
   const { status, query } = state.wallFilter;
-  const filtered = state.reviews.cards.filter((card) => {
-    if (state.globalGame !== 'all' && String(card.gameId) !== state.globalGame) return false;
-    if (status !== 'all' && card.wallGroup !== status) return false;
-    if (query.trim()) {
-      const q = query.trim();
-      const hay = `${card.targetPeriod} ${card.scheduledDate} ${card.actualDrawDate || ''} ${card.gameName}`;
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
+  const filtered = state.reviews.cards
+    .filter((card) => {
+      if (state.globalGame !== 'all' && String(card.gameId) !== state.globalGame) return false;
+      if (status !== 'all' && card.wallGroup !== status) return false;
+      if (query.trim()) {
+        const q = query.trim();
+        const hay = `${card.targetPeriod} ${card.scheduledDate} ${card.actualDrawDate || ''} ${card.gameName}`;
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    })
+    .sort((a, b) => {
+      const aDrawn = a.result ? 0 : 1;
+      const bDrawn = b.result ? 0 : 1;
+      if (aDrawn !== bDrawn) return aDrawn - bDrawn;
+      return String(b.actualDrawDate || b.scheduledDate).localeCompare(String(a.actualDrawDate || a.scheduledDate));
+    });
+
+  const statutoryRef = (gid, tierKey) => {
+    const map = {
+      0: { third: 150000, fourth: 20000, fifth: 4000, sixth: 800, seventh: 400, eighth: 200, ninth: 100, normal: 100 },
+      1: { fifth: 2000, sixth: 1000, seventh: 400, normal: 400 },
+      2: { second: 20000, third: 300, fourth: 50 },
+    };
+    return map[gid]?.[tierKey] ?? null;
+  };
 
   const renderBallCheckRow = (label, pair, gid, matchObj) => {
     const hitSet = new Set(matchObj?.hitNumbers || []);
@@ -407,7 +457,12 @@ function renderWallSection() {
     const z2 = gid === 0 && pair.zone2 != null
       ? `<span class="zone-divider"></span><span class="ball-static ${matchObj?.extraHit ? 'hit' : 'extra'}">${pad2(pair.zone2)}</span>`
       : '';
-    const hitsMeta = matchObj ? `<span class="date-inline mono" style="margin-left:auto">${matchObj.mainHits}碼·${esc(matchObj.tier?.name || '未中')}</span>` : '';
+    const hitLabel = matchObj
+      ? `${matchObj.mainHits}${gid === 0 ? `+${matchObj.extraHit ? 1 : 0}` : '碼'}·${matchObj.tier?.name || '未中'}`
+      : '';
+    const hitsMeta = matchObj
+      ? `<span class="date-inline mono ${matchObj.won ? 'pos' : ''}" style="margin-left:auto;font-weight:${matchObj.won ? 800 : 600}">${esc(hitLabel)}</span>`
+      : '';
     return `<div class="wall-row"><span class="wall-row-label">${label}</span><div class="ball-row">${balls}${z2}${hitsMeta}</div></div>`;
   };
 
@@ -426,19 +481,47 @@ function renderWallSection() {
       ? `<div class="wall-row"><span class="wall-row-label">開獎</span><div class="ball-row">${res.main.map((b) => `<span class="ball-static">${pad2(b)}</span>`).join('')}${res.extra != null ? `<span class="zone-divider"></span><span class="ball-static extra">${pad2(res.extra)}</span>` : ''}</div></div>`
       : '';
 
+    let statusBadgeHtml;
+    if (amt?.fullyPriced) {
+      statusBadgeHtml = `<span class="mono ${pnlCls(amt.netAmount)}" style="font-size:0.74rem;font-weight:800">${fmtSignedMoney(amt.netAmount)}</span>`;
+    } else if (res?.eitherWon) {
+      const tierName = res.groupA?.tier?.name || res.groupB?.tier?.name || '中獎';
+      statusBadgeHtml = `<span class="status-chip ok">中${esc(tierName)}·待核</span>`;
+    } else {
+      statusBadgeHtml = `<span class="status-chip ${st.cls}">${st.label}</span>`;
+    }
+
+    const preRanks = c.reviewFacts?.section4_preDrawRanks;
+    const preRanksLine = preRanks?.drawnMainRanks?.length
+      ? preRanks.drawnMainRanks.map((r) => `${pad2(r.ball)}(#${r.finalRank}·${r.bucket === 'A' ? 'A' : r.bucket === 'B' ? 'B' : '未'})`).join(' ')
+        + (preRanks.drawnZone2Rank ? ` | 二區${pad2(preRanks.drawnZone2Rank.ball)}(#${preRanks.drawnZone2Rank.finalRank}·${preRanks.drawnZone2Rank.bucket})` : '')
+      : null;
+
+    const pendingRefNotes = [];
+    if (res && !amt?.fullyPriced) {
+      for (const [lbl, grp] of [['A', res.groupA], ['B', res.groupB]]) {
+        if (grp?.won && grp.tier) {
+          const refAmt = statutoryRef(c.gameId, grp.tier.key);
+          if (refAmt) pendingRefNotes.push(`${lbl}組${grp.tier.name}法定參考 $${refAmt.toLocaleString('en-US')}（待官方 API 核價後入正式帳本）`);
+        }
+      }
+    }
+
     const qaHtml = isRevOpen
       ? `
         <div class="review-qa">
-          <p><strong>鎖定快照：</strong><span class="mono">${esc(c.snapshotSha256?.slice(0, 12))}</span> · 模型 M03(法${c.activeMethod}) · 當時信心 A=${c.confidenceA?.value?.toFixed(2) ?? '—'}% / B=${c.confidenceB?.value?.toFixed(2) ?? '—'}%</p>
+          <p><strong>鎖定快照：</strong><span class="mono">${esc(c.snapshotSha256?.slice(0, 12))}</span> · M03(法${c.activeMethod}) · 當時信心 A=${c.confidenceA?.value?.toFixed(2) ?? '—'}% / B=${c.confidenceB?.value?.toFixed(2) ?? '—'}%</p>
+          ${pendingRefNotes.length ? `<p class="pos"><strong>核價參考：</strong>${esc(pendingRefNotes.join('；'))}</p>` : ''}
+          ${preRanksLine ? `<p><strong>開獎前球號排名診斷：</strong><span class="mono">${esc(preRanksLine)}</span></p>` : ''}
           <p><strong>1. 假設支持度：</strong>${res ? (res.eitherWon ? '本期命中屬理論覆蓋區間內正常表現，單期樣本不足以支持偏差假設。' : '未中落於公平隨機預期波動內，不得單憑單次未中歸因。') : '尚未開獎，鎖單已事前封存待自動對獎。'}</p>
-          <p><strong>2. 波動與基準比較：</strong>現行模型 M03 跨 9,642 期樣本外與公平隨機基準 M01 無統計顯著差異，持續接受 100 期前瞻配對檢驗。</p>
-          <p><strong>3. 權重與過度擬合控管：</strong>依第 12 章嚴禁因連續未中調整參數；所有候選模型須通過全套 7 項閘門才允許升級。</p>
+          <p><strong>2. 波動與基準比較：</strong>現行模型 M03 跨 9,644 期樣本外與公平隨機基準 M01 無統計顯著差異，持續接受 100 期前瞻配對檢驗。</p>
+          <p><strong>3. 權重與過度擬合控管：</strong>依第 12 章嚴禁因連續未中調整參數；候選模型須通過全套 7 項閘門才允許升級。</p>
           ${c.reviewSummary ? `<p><strong>系統檢討：</strong>${esc(c.reviewSummary)}</p>` : ''}
         </div>`
       : '';
 
     return `
-      <div class="group-block">
+      <div class="group-block" id="wall-lock-${esc(c.lockId)}">
         <div class="card-header" style="margin-bottom:4px;padding-bottom:4px">
           <div class="card-title-left">
             <span class="game-badge g${c.gameId}">${esc(c.gameName)}</span>
@@ -446,7 +529,7 @@ function renderWallSection() {
             <span class="date-inline mono">${fmtShortDate(c.actualDrawDate || c.scheduledDate)}</span>
           </div>
           <div class="card-title-right">
-            <span class="mono ${pnlCls(amt?.netAmount)}" style="font-size:0.74rem;font-weight:700">${amt?.fullyPriced ? fmtSignedMoney(amt.netAmount) : st.label}</span>
+            ${statusBadgeHtml}
             <button type="button" class="btn-sm ${isRevOpen ? 'is-active' : ''}" data-action="toggle-review" data-lock="${esc(c.lockId)}">${isRevOpen ? '收檢討' : '7問檢討'}</button>
           </div>
         </div>
@@ -1019,6 +1102,13 @@ document.addEventListener('click', (e) => {
     const id = btn.dataset.lock;
     state.expandedReviewId = state.expandedReviewId === id ? null : id;
     renderTerminal();
+  } else if (action === 'jump-review') {
+    const id = btn.dataset.lock;
+    state.wallFilter.status = 'all';
+    state.wallFilter.query = '';
+    state.expandedReviewId = id;
+    renderTerminal();
+    document.getElementById(`wall-lock-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   } else if (action === 'chart-mode') {
     state.chartMode = btn.dataset.mode;
     state.chartHoverIdx = null;
