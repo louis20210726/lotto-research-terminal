@@ -33,7 +33,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T07:32:21.087Z",
+          "latestBatchAtUtc": "2026-12-29T13:22:49.651Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckMismatches": 0,
@@ -8361,22 +8361,22 @@
     "1": {
       "gameId": 1,
       "gameName": "大樂透",
-      "historyN": 2511,
-      "backtestN": 2211,
+      "historyN": 2512,
+      "backtestN": 2212,
       "recentN": 443,
-      "throughDate": "2026-12-25",
+      "throughDate": "2026-12-29",
       "completeness": {
         "gameId": 1,
         "gameName": "大樂透",
         "firstDate": "2004-01-05",
-        "lastDate": "2026-12-25",
+        "lastDate": "2026-12-29",
         "firstPeriod": null,
-        "lastPeriod": "115000117",
-        "dedupedCount": 2511,
-        "usableMainCount": 2511,
-        "prizeJudgeableCount": 2511,
+        "lastPeriod": "115000118",
+        "dedupedCount": 2512,
+        "usableMainCount": 2512,
+        "prizeJudgeableCount": 2512,
         "payoutVerifiableCount": 0,
-        "officialPeriodCount": 423,
+        "officialPeriodCount": 424,
         "legacyPeriodMissingCount": 2088,
         "specialMissingCount": 0,
         "conflictCount": 0,
@@ -8403,7 +8403,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T07:32:21.087Z",
+          "latestBatchAtUtc": "2026-12-29T13:22:49.651Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckMismatches": 0,
@@ -8510,10 +8510,10 @@
       "phenomena": {
         "gameId": 1,
         "cutoff": 1757,
-        "totalDraws": 2511,
+        "totalDraws": 2512,
         "consecutive": {
-          "observedCount": 1274,
-          "observedRate": 0.5073675826363998,
+          "observedCount": 1275,
+          "observedRate": 0.5075636942675159,
           "theoreticalRate": 0.4951984494075151
         },
         "phenomena": [
@@ -8526,10 +8526,10 @@
             "trainExpected": 974.0884872913499,
             "trainDirectionPositive": true,
             "oddsRatioR": 1.004509938983296,
-            "valN": 754,
+            "valN": 755,
             "valA": 415,
-            "valExpected": 425.28240846418237,
-            "evidenceRatio": 0.9529951090532084,
+            "valExpected": 425.8464434886707,
+            "evidenceRatio": 0.9505770657667081,
             "threshold": 260,
             "passed": false,
             "directionNote": "倍率大於等於 1"
@@ -8543,10 +8543,10 @@
             "trainExpected": 974.0884872913499,
             "trainDirectionPositive": false,
             "oddsRatioR": 0.9606763847658711,
-            "valN": 754,
+            "valN": 755,
             "valA": 412,
-            "valExpected": 425.28240846418237,
-            "evidenceRatio": 1.4672835797190025,
+            "valExpected": 425.8464434886707,
+            "evidenceRatio": 1.5005659774627502,
             "threshold": 260,
             "passed": false,
             "directionNote": "倍率小於 1（支持較少出現，非較容易開）"
@@ -8560,10 +8560,10 @@
             "trainExpected": 974.0884872913499,
             "trainDirectionPositive": false,
             "oddsRatioR": 0.9857864000763831,
-            "valN": 754,
+            "valN": 755,
             "valA": 440,
-            "valExpected": 425.28240846418237,
-            "evidenceRatio": 0.7947714250249119,
+            "valExpected": 425.8464434886707,
+            "evidenceRatio": 0.8011945764510976,
             "threshold": 260,
             "passed": false,
             "directionNote": "倍率小於 1（支持較少出現，非較容易開）"
@@ -8591,7 +8591,7 @@
         "fixedHistEnd": 2511,
         "fixedSplit": 2068,
         "fairEitherP": 0.061724283504289094,
-        "forwardSampleN": 0,
+        "forwardSampleN": 1,
         "qualifiedCount": 0,
         "selectedRule": null,
         "rules": [
@@ -8618,15 +8618,15 @@
             "tieCutoffARate": 1,
             "tieCutoffBRate": 1,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
@@ -8634,8 +8634,8 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -8650,7 +8650,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -8679,15 +8679,15 @@
             "tieCutoffARate": 0,
             "tieCutoffBRate": 1,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
@@ -8695,8 +8695,8 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -8711,7 +8711,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -8740,15 +8740,15 @@
             "tieCutoffARate": 0,
             "tieCutoffBRate": 1,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
@@ -8756,8 +8756,8 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -8772,7 +8772,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -8801,15 +8801,15 @@
             "tieCutoffARate": 1,
             "tieCutoffBRate": 0.6246042514699232,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
@@ -8817,8 +8817,8 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -8833,7 +8833,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -8862,23 +8862,23 @@
             "tieCutoffARate": 0.5083672546359114,
             "tieCutoffBRate": 0.46178199909543194,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -8893,7 +8893,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -8922,15 +8922,15 @@
             "tieCutoffARate": 0,
             "tieCutoffBRate": 0.0004522840343735866,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
@@ -8938,8 +8938,8 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -8954,7 +8954,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -8983,15 +8983,15 @@
             "tieCutoffARate": 0,
             "tieCutoffBRate": 0,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
@@ -8999,8 +8999,8 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -9015,7 +9015,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -9044,15 +9044,15 @@
             "tieCutoffARate": 0.0004522840343735866,
             "tieCutoffBRate": 0,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
@@ -9060,8 +9060,8 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -9076,7 +9076,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -9105,15 +9105,15 @@
             "tieCutoffARate": 0.4830393487109905,
             "tieCutoffBRate": 0.663048394391678,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
@@ -9121,8 +9121,8 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -9137,7 +9137,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -9166,23 +9166,23 @@
             "tieCutoffARate": 0.24694708276797828,
             "tieCutoffBRate": 0.4559023066485753,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -9197,7 +9197,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -9226,23 +9226,23 @@
             "tieCutoffARate": 0.005427408412483039,
             "tieCutoffBRate": 0.010854816824966078,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -9257,7 +9257,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -9286,23 +9286,23 @@
             "tieCutoffARate": 0.4025327905924921,
             "tieCutoffBRate": 0.5187697874265038,
             "forward": {
-              "n": 0,
+              "n": 1,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1,
+              "fullE": 0.9644738398881009,
               "half1N": 0,
               "half1W": 0,
-              "half2N": 0,
+              "half2N": 1,
               "half2W": 0
             },
             "path1": {
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（0/100）",
-                "前瞻證據比 E=1.00 未達 720",
+                "前瞻樣本不足（1/100）",
+                "前瞻證據比 E=0.96 未達 720",
                 "前瞻未勝同期間基礎法（0 vs 0）"
               ]
             },
@@ -9317,7 +9317,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（0/100）"
+                "第一批前瞻樣本不足（1/100）"
               ]
             },
             "qualified": false,
@@ -9330,52 +9330,52 @@
         "activeMethod": 0,
         "currentRoundNum": 1,
         "currentThresholdT": 120,
-        "totalValidPaired": 0,
+        "totalValidPaired": 1,
         "completedRounds": [],
         "inProgress": {
           "roundNum": 1,
           "activeMethod": 0,
           "altMethod": 1,
-          "validCount": 0,
+          "validCount": 1,
           "targetCount": 100,
           "activeWins": 0,
           "altWins": 0,
           "altOnlyWins": 0,
           "activeOnlyWins": 0,
           "bothWins": 0,
-          "bothLosses": 0,
+          "bothLosses": 1,
           "currentE": 1,
           "thresholdT": 120
         },
         "pairedPnlComparison": {
-          "pricedCount": 0,
+          "pricedCount": 1,
           "costPerMethod": 100,
-          "totalCostPerMethod": 0,
+          "totalCostPerMethod": 100,
           "method0Return": 0,
           "method1Return": 0,
-          "method0Net": null,
-          "method1Net": null
+          "method0Net": -100,
+          "method1Net": -100
         }
       },
       "backtests": {
         "0": {
           "full": {
-            "totalRecords": 2211,
+            "totalRecords": 2212,
             "groupA": {
-              "validN": 2211,
+              "validN": 2212,
               "wins": 66,
-              "rate": 0.029850746268656716,
-              "diffPctPts": -0.11010339893215079,
-              "avgMainHits": 0.7349615558570782,
+              "rate": 0.029837251356238697,
+              "diffPctPts": -0.11145289017395268,
+              "avgMainHits": 0.7350813743218807,
               "wilson": {
                 "win": 66,
-                "n": 2211,
-                "lower": 0.023532241441636813,
-                "value": 2.3532241441636814
+                "n": 2212,
+                "lower": 0.0235215725776842,
+                "value": 2.35215725776842
               },
-              "pValue": 0.6343851130742689,
+              "pValue": 0.6358035100107358,
               "fairSim": {
-                "n": 2211,
+                "n": 2212,
                 "p": 0.030951780257978224,
                 "trials": 10000,
                 "low95": 53,
@@ -9384,20 +9384,20 @@
               }
             },
             "groupB": {
-              "validN": 2211,
+              "validN": 2212,
               "wins": 66,
-              "rate": 0.029850746268656716,
-              "diffPctPts": -0.11010339893215079,
-              "avgMainHits": 0.7322478516508367,
+              "rate": 0.029837251356238697,
+              "diffPctPts": -0.11145289017395268,
+              "avgMainHits": 0.7319168173598554,
               "wilson": {
                 "win": 66,
-                "n": 2211,
-                "lower": 0.023532241441636813,
-                "value": 2.3532241441636814
+                "n": 2212,
+                "lower": 0.0235215725776842,
+                "value": 2.35215725776842
               },
-              "pValue": 0.6343851130742689,
+              "pValue": 0.6358035100107358,
               "fairSim": {
-                "n": 2211,
+                "n": 2212,
                 "p": 0.030951780257978224,
                 "trials": 10000,
                 "low95": 53,
@@ -9406,14 +9406,14 @@
               }
             },
             "either": {
-              "validN": 2211,
+              "validN": 2212,
               "wins": 132,
               "bothWins": 0,
-              "rate": 0.05970149253731343,
-              "diffPctPts": -0.20227909669756627,
-              "pValue": 0.6660150966803766,
+              "rate": 0.059674502712477394,
+              "diffPctPts": -0.20497807918117006,
+              "pValue": 0.667984269805862,
               "fairSim": {
-                "n": 2211,
+                "n": 2212,
                 "p": 0.061724283504289094,
                 "trials": 10000,
                 "low95": 115,
@@ -9422,16 +9422,16 @@
               }
             },
             "financials": {
-              "lockedTheoreticalCost": 221100,
-              "settleableCost": 207900,
+              "lockedTheoreticalCost": 221200,
+              "settleableCost": 208000,
               "totalReturn": 0,
-              "netTotal": -207900,
+              "netTotal": -208000,
               "roiPct": -100,
-              "settledCount": 2079,
+              "settledCount": 2080,
               "pendingPayoutCount": 132,
               "awaitingDrawCount": 0,
               "profitablePeriods": 0,
-              "maxDrawdown": 207900,
+              "maxDrawdown": 208000,
               "maxLosingStreak": 87,
               "meanNet": -100,
               "medianNet": -100,
@@ -11516,7 +11516,8 @@
                 -207600,
                 -207700,
                 -207800,
-                -207900
+                -207900,
+                -208000
               ]
             }
           },
@@ -11549,7 +11550,7 @@
               "wins": 13,
               "rate": 0.029345372460496615,
               "diffPctPts": -0.16064077974816093,
-              "avgMainHits": 0.7494356659142212,
+              "avgMainHits": 0.7471783295711061,
               "wilson": {
                 "win": 13,
                 "n": 443,
@@ -12023,6 +12024,36 @@
             }
           },
           "recentSampleRecords": [
+            {
+              "period": "115000118",
+              "drawDate": "2026-12-29",
+              "throughDate": "2026-12-25",
+              "pairA": {
+                "main": [
+                  2,
+                  8,
+                  11,
+                  15,
+                  23,
+                  36
+                ]
+              },
+              "pairB": {
+                "main": [
+                  1,
+                  26,
+                  32,
+                  34,
+                  35,
+                  41
+                ]
+              },
+              "mainHitsA": 1,
+              "tierA": "未中",
+              "mainHitsB": 0,
+              "tierB": "未中",
+              "eitherWon": false
+            },
             {
               "period": "115000117",
               "drawDate": "2026-12-25",
@@ -13792,57 +13823,27 @@
               "mainHitsB": 0,
               "tierB": "未中",
               "eitherWon": false
-            },
-            {
-              "period": "115000058",
-              "drawDate": "2026-06-02",
-              "throughDate": "2026-05-29",
-              "pairA": {
-                "main": [
-                  2,
-                  11,
-                  15,
-                  22,
-                  39,
-                  43
-                ]
-              },
-              "pairB": {
-                "main": [
-                  1,
-                  8,
-                  25,
-                  36,
-                  41,
-                  46
-                ]
-              },
-              "mainHitsA": 0,
-              "tierA": "未中",
-              "mainHitsB": 1,
-              "tierB": "未中",
-              "eitherWon": false
             }
           ]
         },
         "1": {
           "full": {
-            "totalRecords": 2211,
+            "totalRecords": 2212,
             "groupA": {
-              "validN": 2211,
+              "validN": 2212,
               "wins": 68,
-              "rate": 0.03075531433740389,
-              "diffPctPts": -0.019646592057433535,
-              "avgMainHits": 0.7349615558570782,
+              "rate": 0.03074141048824593,
+              "diffPctPts": -0.02103697697322937,
+              "avgMainHits": 0.7350813743218807,
               "wilson": {
                 "win": 68,
-                "n": 2211,
-                "lower": 0.024332858526694843,
-                "value": 2.4332858526694845
+                "n": 2212,
+                "lower": 0.024321826075264827,
+                "value": 2.4321826075264825
               },
-              "pValue": 0.5381260602196619,
+              "pValue": 0.5396323778225858,
               "fairSim": {
-                "n": 2211,
+                "n": 2212,
                 "p": 0.030951780257978224,
                 "trials": 10000,
                 "low95": 53,
@@ -13851,20 +13852,20 @@
               }
             },
             "groupB": {
-              "validN": 2211,
+              "validN": 2212,
               "wins": 74,
-              "rate": 0.03346901854364541,
-              "diffPctPts": 0.2517238285667186,
-              "avgMainHits": 0.7304387155133424,
+              "rate": 0.03345388788426763,
+              "diffPctPts": 0.25021076262894093,
+              "avgMainHits": 0.7301084990958409,
               "wilson": {
                 "win": 74,
-                "n": 2211,
-                "lower": 0.0267441799185239,
-                "value": 2.67441799185239
+                "n": 2212,
+                "lower": 0.02673205221871265,
+                "value": 2.673205221871265
               },
-              "pValue": 0.26309789803670375,
+              "pValue": 0.2643565217759836,
               "fairSim": {
-                "n": 2211,
+                "n": 2212,
                 "p": 0.030951780257978224,
                 "trials": 10000,
                 "low95": 53,
@@ -13873,14 +13874,14 @@
               }
             },
             "either": {
-              "validN": 2211,
+              "validN": 2212,
               "wins": 142,
               "bothWins": 0,
-              "rate": 0.0642243328810493,
-              "diffPctPts": 0.2500049376760204,
-              "pValue": 0.32469122690023217,
+              "rate": 0.06419529837251356,
+              "diffPctPts": 0.2471014868224465,
+              "pValue": 0.3266700103863258,
               "fairSim": {
-                "n": 2211,
+                "n": 2212,
                 "p": 0.061724283504289094,
                 "trials": 10000,
                 "low95": 115,
@@ -13889,16 +13890,16 @@
               }
             },
             "financials": {
-              "lockedTheoreticalCost": 221100,
-              "settleableCost": 206900,
+              "lockedTheoreticalCost": 221200,
+              "settleableCost": 207000,
               "totalReturn": 0,
-              "netTotal": -206900,
+              "netTotal": -207000,
               "roiPct": -100,
-              "settledCount": 2069,
+              "settledCount": 2070,
               "pendingPayoutCount": 142,
               "awaitingDrawCount": 0,
               "profitablePeriods": 0,
-              "maxDrawdown": 206900,
+              "maxDrawdown": 207000,
               "maxLosingStreak": 87,
               "meanNet": -100,
               "medianNet": -100,
@@ -15973,7 +15974,8 @@
                 -206600,
                 -206700,
                 -206800,
-                -206900
+                -206900,
+                -207000
               ]
             }
           },
@@ -16006,7 +16008,7 @@
               "wins": 14,
               "rate": 0.03160270880361174,
               "diffPctPts": 0.06509285456335161,
-              "avgMainHits": 0.744920993227991,
+              "avgMainHits": 0.7426636568848759,
               "wilson": {
                 "win": 14,
                 "n": 443,
@@ -16476,6 +16478,36 @@
             }
           },
           "recentSampleRecords": [
+            {
+              "period": "115000118",
+              "drawDate": "2026-12-29",
+              "throughDate": "2026-12-25",
+              "pairA": {
+                "main": [
+                  2,
+                  8,
+                  11,
+                  15,
+                  23,
+                  35
+                ]
+              },
+              "pairB": {
+                "main": [
+                  1,
+                  26,
+                  32,
+                  34,
+                  36,
+                  41
+                ]
+              },
+              "mainHitsA": 1,
+              "tierA": "未中",
+              "mainHitsB": 0,
+              "tierB": "未中",
+              "eitherWon": false
+            },
             {
               "period": "115000117",
               "drawDate": "2026-12-25",
@@ -18245,36 +18277,6 @@
               "mainHitsB": 0,
               "tierB": "未中",
               "eitherWon": false
-            },
-            {
-              "period": "115000058",
-              "drawDate": "2026-06-02",
-              "throughDate": "2026-05-29",
-              "pairA": {
-                "main": [
-                  2,
-                  11,
-                  15,
-                  22,
-                  39,
-                  43
-                ]
-              },
-              "pairB": {
-                "main": [
-                  1,
-                  8,
-                  25,
-                  36,
-                  41,
-                  46
-                ]
-              },
-              "mainHitsA": 0,
-              "tierA": "未中",
-              "mainHitsB": 1,
-              "tierB": "未中",
-              "eitherWon": false
             }
           ]
         }
@@ -18283,22 +18285,22 @@
     "2": {
       "gameId": 2,
       "gameName": "今彩539",
-      "historyN": 6057,
-      "backtestN": 5757,
+      "historyN": 6058,
+      "backtestN": 5758,
       "recentN": 1152,
-      "throughDate": "2026-12-28",
+      "throughDate": "2026-12-29",
       "completeness": {
         "gameId": 2,
         "gameName": "今彩539",
         "firstDate": "2007-01-01",
-        "lastDate": "2026-12-28",
+        "lastDate": "2026-12-29",
         "firstPeriod": null,
-        "lastPeriod": "115000313",
-        "dedupedCount": 6057,
-        "usableMainCount": 6057,
-        "prizeJudgeableCount": 6057,
+        "lastPeriod": "115000314",
+        "dedupedCount": 6058,
+        "usableMainCount": 6058,
+        "prizeJudgeableCount": 6058,
         "payoutVerifiableCount": 0,
-        "officialPeriodCount": 1154,
+        "officialPeriodCount": 1155,
         "legacyPeriodMissingCount": 4903,
         "specialMissingCount": 0,
         "conflictCount": 0,
@@ -18310,7 +18312,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T07:32:21.087Z",
+          "latestBatchAtUtc": "2026-12-29T13:22:49.651Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckMismatches": 0,
@@ -18404,10 +18406,10 @@
       "phenomena": {
         "gameId": 2,
         "cutoff": 4239,
-        "totalDraws": 6057,
+        "totalDraws": 6058,
         "consecutive": {
-          "observedCount": 2644,
-          "observedRate": 0.43651972923889715,
+          "observedCount": 2645,
+          "observedRate": 0.43661274347969625,
           "theoreticalRate": 0.4361649098491204
         },
         "phenomena": [
@@ -18420,10 +18422,10 @@
             "trainExpected": 2174.8440904756694,
             "trainDirectionPositive": false,
             "oddsRatioR": 0.9935118558336954,
-            "valN": 1818,
-            "valA": 969,
-            "valExpected": 939.3838338048683,
-            "evidenceRatio": 0.8167692107862046,
+            "valN": 1819,
+            "valA": 970,
+            "valExpected": 939.900546584739,
+            "evidenceRatio": 0.8141995039391947,
             "threshold": 260,
             "passed": false,
             "directionNote": "倍率小於 1（支持較少出現，非較容易開）"
@@ -18437,10 +18439,10 @@
             "trainExpected": 2174.8440904756694,
             "trainDirectionPositive": true,
             "oddsRatioR": 1.0439263162746704,
-            "valN": 1818,
+            "valN": 1819,
             "valA": 931,
-            "valExpected": 939.3838338048683,
-            "evidenceRatio": 0.45855360498843306,
+            "valExpected": 939.900546584739,
+            "evidenceRatio": 0.4483766701293428,
             "threshold": 260,
             "passed": false,
             "directionNote": "倍率大於等於 1"
@@ -18454,10 +18456,10 @@
             "trainExpected": 2174.8440904756694,
             "trainDirectionPositive": true,
             "oddsRatioR": 1.026179595536817,
-            "valN": 1818,
+            "valN": 1819,
             "valA": 940,
-            "valExpected": 939.3838338048683,
-            "evidenceRatio": 0.8731675336504858,
+            "valExpected": 939.900546584739,
+            "evidenceRatio": 0.8615135541380693,
             "threshold": 260,
             "passed": false,
             "directionNote": "倍率大於等於 1"
@@ -18485,7 +18487,7 @@
         "fixedHistEnd": 6056,
         "fixedSplit": 4904,
         "fairEitherP": 0.2225626436152752,
-        "forwardSampleN": 1,
+        "forwardSampleN": 2,
         "qualifiedCount": 0,
         "selectedRule": null,
         "rules": [
@@ -18512,13 +18514,13 @@
             "tieCutoffARate": 0.28405142460041694,
             "tieCutoffBRate": 0.3997567755385685,
             "forward": {
-              "n": 1,
+              "n": 2,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 0.9167850961597286,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
               "half2W": 0
@@ -18528,9 +18530,10 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=0.92 未達 720",
+                "前瞻未勝同期間基礎法（0 vs 0）",
+                "前後半段未皆高於公平基準（前半 0/1、後半 0/1）"
               ]
             },
             "path2": {
@@ -18544,7 +18547,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -18573,13 +18576,13 @@
             "tieCutoffARate": 1,
             "tieCutoffBRate": 0.579221681723419,
             "forward": {
-              "n": 1,
+              "n": 2,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 0.9167850961597286,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
               "half2W": 0
@@ -18589,9 +18592,10 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=0.92 未達 720",
+                "前瞻未勝同期間基礎法（0 vs 0）",
+                "前後半段未皆高於公平基準（前半 0/1、後半 0/1）"
               ]
             },
             "path2": {
@@ -18605,7 +18609,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -18634,24 +18638,24 @@
             "tieCutoffARate": 0,
             "tieCutoffBRate": 0,
             "forward": {
-              "n": 1,
-              "w": 0,
+              "n": 2,
+              "w": 1,
               "winA": 0,
-              "winB": 0,
+              "winB": 1,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 1.098032920146392,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
-              "half2W": 0
+              "half2W": 1
             },
             "path1": {
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=1.10 未達 720",
+                "前後半段未皆高於公平基準（前半 0/1、後半 1/1）"
               ]
             },
             "path2": {
@@ -18665,7 +18669,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -18694,13 +18698,13 @@
             "tieCutoffARate": 0,
             "tieCutoffBRate": 1,
             "forward": {
-              "n": 1,
+              "n": 2,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 0.9167850961597286,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
               "half2W": 0
@@ -18709,9 +18713,10 @@
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=0.92 未達 720",
+                "前瞻未勝同期間基礎法（0 vs 0）",
+                "前後半段未皆高於公平基準（前半 0/1、後半 0/1）"
               ]
             },
             "path2": {
@@ -18725,7 +18730,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -18754,13 +18759,13 @@
             "tieCutoffARate": 0,
             "tieCutoffBRate": 0.00017373175816539263,
             "forward": {
-              "n": 1,
+              "n": 2,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 0.9167850961597286,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
               "half2W": 0
@@ -18769,9 +18774,10 @@
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=0.92 未達 720",
+                "前瞻未勝同期間基礎法（0 vs 0）",
+                "前後半段未皆高於公平基準（前半 0/1、後半 0/1）"
               ]
             },
             "path2": {
@@ -18785,7 +18791,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -18814,13 +18820,13 @@
             "tieCutoffARate": 1,
             "tieCutoffBRate": 1,
             "forward": {
-              "n": 1,
+              "n": 2,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 0.9167850961597286,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
               "half2W": 0
@@ -18829,9 +18835,10 @@
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=0.92 未達 720",
+                "前瞻未勝同期間基礎法（0 vs 0）",
+                "前後半段未皆高於公平基準（前半 0/1、後半 0/1）"
               ]
             },
             "path2": {
@@ -18845,7 +18852,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -18874,13 +18881,13 @@
             "tieCutoffARate": 0.4155663655316192,
             "tieCutoffBRate": 0.3455524669909659,
             "forward": {
-              "n": 1,
+              "n": 2,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 0.9167850961597286,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
               "half2W": 0
@@ -18890,9 +18897,10 @@
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
                 "歷史前段命中率未嚴格高於公平率",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=0.92 未達 720",
+                "前瞻未勝同期間基礎法（0 vs 0）",
+                "前後半段未皆高於公平基準（前半 0/1、後半 0/1）"
               ]
             },
             "path2": {
@@ -18906,7 +18914,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -18935,23 +18943,24 @@
             "tieCutoffARate": 0.30993745656706045,
             "tieCutoffBRate": 0.4876650451702571,
             "forward": {
-              "n": 1,
+              "n": 2,
               "w": 1,
               "winA": 1,
               "winB": 0,
               "baseW": 0,
-              "fullE": 1.149770567027204,
-              "half1N": 0,
-              "half1W": 0,
+              "fullE": 1.098032920146392,
+              "half1N": 1,
+              "half1W": 1,
               "half2N": 1,
-              "half2W": 1
+              "half2W": 0
             },
             "path1": {
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=1.15 未達 720"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=1.10 未達 720",
+                "前後半段未皆高於公平基準（前半 1/1、後半 0/1）"
               ]
             },
             "path2": {
@@ -18965,7 +18974,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -18994,13 +19003,13 @@
             "tieCutoffARate": 0.21125781792911744,
             "tieCutoffBRate": 0.3754343293954135,
             "forward": {
-              "n": 1,
+              "n": 2,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 0.9167850961597286,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
               "half2W": 0
@@ -19009,9 +19018,10 @@
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=0.92 未達 720",
+                "前瞻未勝同期間基礎法（0 vs 0）",
+                "前後半段未皆高於公平基準（前半 0/1、後半 0/1）"
               ]
             },
             "path2": {
@@ -19025,7 +19035,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -19054,24 +19064,24 @@
             "tieCutoffARate": 0,
             "tieCutoffBRate": 1,
             "forward": {
-              "n": 1,
-              "w": 0,
-              "winA": 0,
+              "n": 2,
+              "w": 1,
+              "winA": 1,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 1.098032920146392,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
-              "half2W": 0
+              "half2W": 1
             },
             "path1": {
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=1.10 未達 720",
+                "前後半段未皆高於公平基準（前半 0/1、後半 1/1）"
               ]
             },
             "path2": {
@@ -19085,7 +19095,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -19114,13 +19124,13 @@
             "tieCutoffARate": 0.00017373175816539263,
             "tieCutoffBRate": 0.00034746351633078526,
             "forward": {
-              "n": 1,
+              "n": 2,
               "w": 0,
               "winA": 0,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 0.9167850961597286,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
               "half2W": 0
@@ -19129,9 +19139,10 @@
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=0.92 未達 720",
+                "前瞻未勝同期間基礎法（0 vs 0）",
+                "前後半段未皆高於公平基準（前半 0/1、後半 0/1）"
               ]
             },
             "path2": {
@@ -19145,7 +19156,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -19174,24 +19185,24 @@
             "tieCutoffARate": 0.002779708130646282,
             "tieCutoffBRate": 0.0020847810979847115,
             "forward": {
-              "n": 1,
-              "w": 0,
-              "winA": 0,
+              "n": 2,
+              "w": 1,
+              "winA": 1,
               "winB": 0,
               "baseW": 0,
-              "fullE": 0.9571240910157166,
-              "half1N": 0,
+              "fullE": 1.098032920146392,
+              "half1N": 1,
               "half1W": 0,
               "half2N": 1,
-              "half2W": 0
+              "half2W": 1
             },
             "path1": {
               "passed": false,
               "missing": [
                 "歷史尾段 p_adj=1.0000 未達 <0.05",
-                "前瞻樣本不足（1/100）",
-                "前瞻證據比 E=0.96 未達 720",
-                "前瞻未勝同期間基礎法（0 vs 0）"
+                "前瞻樣本不足（2/100）",
+                "前瞻證據比 E=1.10 未達 720",
+                "前後半段未皆高於公平基準（前半 0/1、後半 1/1）"
               ]
             },
             "path2": {
@@ -19205,7 +19216,7 @@
               "half1Ok": false,
               "half2Ok": false,
               "missing": [
-                "第一批前瞻樣本不足（1/100）"
+                "第一批前瞻樣本不足（2/100）"
               ]
             },
             "qualified": false,
@@ -19218,108 +19229,108 @@
         "activeMethod": 0,
         "currentRoundNum": 1,
         "currentThresholdT": 120,
-        "totalValidPaired": 1,
+        "totalValidPaired": 2,
         "completedRounds": [],
         "inProgress": {
           "roundNum": 1,
           "activeMethod": 0,
           "altMethod": 1,
-          "validCount": 1,
+          "validCount": 2,
           "targetCount": 100,
           "activeWins": 0,
           "altWins": 0,
           "altOnlyWins": 0,
           "activeOnlyWins": 0,
           "bothWins": 0,
-          "bothLosses": 1,
+          "bothLosses": 2,
           "currentE": 1,
           "thresholdT": 120
         },
         "pairedPnlComparison": {
-          "pricedCount": 1,
+          "pricedCount": 2,
           "costPerMethod": 100,
-          "totalCostPerMethod": 100,
+          "totalCostPerMethod": 200,
           "method0Return": 0,
           "method1Return": 0,
-          "method0Net": -100,
-          "method1Net": -100
+          "method0Net": -200,
+          "method1Net": -200
         }
       },
       "backtests": {
         "0": {
           "full": {
-            "totalRecords": 5757,
+            "totalRecords": 5758,
             "groupA": {
-              "validN": 5757,
+              "validN": 5758,
               "wins": 632,
-              "rate": 0.10977939899253084,
-              "diffPctPts": -0.41940307703726143,
-              "avgMainHits": 0.6380059058537433,
+              "rate": 0.10976033344911428,
+              "diffPctPts": -0.42130963137891747,
+              "avgMainHits": 0.6378951024661341,
               "wilson": {
                 "win": 632,
-                "n": 5757,
-                "lower": 0.10196279679585686,
-                "value": 10.196279679585686
+                "n": 5758,
+                "lower": 0.10194501425257192,
+                "value": 10.194501425257192
               },
-              "pValue": 0.8467081066434564,
+              "pValue": 0.8478147437841173,
               "fairSim": {
-                "n": 5757,
+                "n": 5758,
                 "p": 0.11397342976290345,
                 "trials": 10000,
-                "low95": 609,
-                "high95": 703,
+                "low95": 610,
+                "high95": 704,
                 "median": 656
               }
             },
             "groupB": {
-              "validN": 5757,
+              "validN": 5758,
               "wins": 650,
-              "rate": 0.11290602744484975,
-              "diffPctPts": -0.10674023180537034,
-              "avgMainHits": 0.6407851311446934,
+              "rate": 0.11288641889544981,
+              "diffPctPts": -0.1087010867453636,
+              "avgMainHits": 0.640673845085099,
               "wilson": {
                 "win": 650,
-                "n": 5757,
-                "lower": 0.10498769590782654,
-                "value": 10.498769590782654
+                "n": 5758,
+                "lower": 0.10496938450177053,
+                "value": 10.496938450177053
               },
-              "pValue": 0.6066714823551822,
+              "pValue": 0.6084844009222627,
               "fairSim": {
-                "n": 5757,
+                "n": 5758,
                 "p": 0.11397342976290345,
                 "trials": 10000,
-                "low95": 609,
-                "high95": 703,
+                "low95": 610,
+                "high95": 704,
                 "median": 656
               }
             },
             "either": {
-              "validN": 5757,
+              "validN": 5758,
               "wins": 1252,
               "bothWins": 30,
-              "rate": 0.21747437901684905,
-              "diffPctPts": -0.5088264598426151,
-              "pValue": 0.8273287014960035,
+              "rate": 0.21743660993400488,
+              "diffPctPts": -0.512603368127032,
+              "pValue": 0.8291140364056964,
               "fairSim": {
-                "n": 5757,
+                "n": 5758,
                 "p": 0.2225626436152752,
                 "trials": 10000,
-                "low95": 1221,
+                "low95": 1220,
                 "high95": 1343,
                 "median": 1281
               }
             },
             "financials": {
-              "lockedTheoreticalCost": 575700,
-              "settleableCost": 450500,
+              "lockedTheoreticalCost": 575800,
+              "settleableCost": 450600,
               "totalReturn": 0,
-              "netTotal": -450500,
+              "netTotal": -450600,
               "roiPct": -100,
-              "settledCount": 4505,
+              "settledCount": 4506,
               "pendingPayoutCount": 1252,
               "awaitingDrawCount": 0,
               "profitablePeriods": 0,
-              "maxDrawdown": 450500,
+              "maxDrawdown": 450600,
               "maxLosingStreak": 38,
               "meanNet": -100,
               "medianNet": -100,
@@ -23830,7 +23841,8 @@
                 -450200,
                 -450300,
                 -450400,
-                -450500
+                -450500,
+                -450600
               ]
             }
           },
@@ -23838,17 +23850,17 @@
             "totalRecords": 1152,
             "groupA": {
               "validN": 1152,
-              "wins": 117,
-              "rate": 0.1015625,
-              "diffPctPts": -1.241092976290345,
-              "avgMainHits": 0.6189236111111112,
+              "wins": 116,
+              "rate": 0.10069444444444445,
+              "diffPctPts": -1.3278985318459002,
+              "avgMainHits": 0.6171875,
               "wilson": {
-                "win": 117,
+                "win": 116,
                 "n": 1152,
-                "lower": 0.08542199622826922,
-                "value": 8.542199622826923
+                "lower": 0.08462262022329448,
+                "value": 8.462262022329448
               },
-              "pValue": 0.9167162045962671,
+              "pValue": 0.93048458002896,
               "fairSim": {
                 "n": 1152,
                 "p": 0.11397342976290345,
@@ -23863,7 +23875,7 @@
               "wins": 133,
               "rate": 0.1154513888888889,
               "diffPctPts": 0.14779591259854452,
-              "avgMainHits": 0.6536458333333334,
+              "avgMainHits": 0.6527777777777778,
               "wilson": {
                 "win": 133,
                 "n": 1152,
@@ -23882,11 +23894,11 @@
             },
             "either": {
               "validN": 1152,
-              "wins": 248,
+              "wins": 247,
               "bothWins": 2,
-              "rate": 0.2152777777777778,
-              "diffPctPts": -0.7284865837497406,
-              "pValue": 0.7342917253248085,
+              "rate": 0.2144097222222222,
+              "diffPctPts": -0.8152921393052986,
+              "pValue": 0.7571927641730811,
               "fairSim": {
                 "n": 1152,
                 "p": 0.2225626436152752,
@@ -23898,15 +23910,15 @@
             },
             "financials": {
               "lockedTheoreticalCost": 115200,
-              "settleableCost": 90400,
+              "settleableCost": 90500,
               "totalReturn": 0,
-              "netTotal": -90400,
+              "netTotal": -90500,
               "roiPct": -100,
-              "settledCount": 904,
-              "pendingPayoutCount": 248,
+              "settledCount": 905,
+              "pendingPayoutCount": 247,
               "awaitingDrawCount": 0,
               "profitablePeriods": 0,
-              "maxDrawdown": 90400,
+              "maxDrawdown": 90500,
               "maxLosingStreak": 38,
               "meanNet": -100,
               "medianNet": -100,
@@ -24816,11 +24828,40 @@
                 -90100,
                 -90200,
                 -90300,
-                -90400
+                -90400,
+                -90500
               ]
             }
           },
           "recentSampleRecords": [
+            {
+              "period": "115000314",
+              "drawDate": "2026-12-29",
+              "throughDate": "2026-12-28",
+              "pairA": {
+                "main": [
+                  5,
+                  12,
+                  17,
+                  34,
+                  39
+                ]
+              },
+              "pairB": {
+                "main": [
+                  1,
+                  6,
+                  28,
+                  32,
+                  37
+                ]
+              },
+              "mainHitsA": 0,
+              "tierA": "未中",
+              "mainHitsB": 0,
+              "tierB": "未中",
+              "eitherWon": false
+            },
             {
               "period": "115000313",
               "drawDate": "2026-12-28",
@@ -26472,111 +26513,83 @@
               "mainHitsB": 0,
               "tierB": "未中",
               "eitherWon": false
-            },
-            {
-              "period": "115000254",
-              "drawDate": "2026-10-20",
-              "throughDate": "2026-10-19",
-              "pairA": {
-                "main": [
-                  2,
-                  5,
-                  8,
-                  23,
-                  34
-                ]
-              },
-              "pairB": {
-                "main": [
-                  7,
-                  25,
-                  35,
-                  37,
-                  38
-                ]
-              },
-              "mainHitsA": 0,
-              "tierA": "未中",
-              "mainHitsB": 1,
-              "tierB": "未中",
-              "eitherWon": false
             }
           ]
         },
         "1": {
           "full": {
-            "totalRecords": 5757,
+            "totalRecords": 5758,
             "groupA": {
-              "validN": 5757,
+              "validN": 5758,
               "wins": 634,
-              "rate": 0.1101268021538996,
-              "diffPctPts": -0.38466276090038526,
-              "avgMainHits": 0.638353309015112,
+              "rate": 0.11010767627648489,
+              "diffPctPts": -0.3865753486418558,
+              "avgMainHits": 0.6382424452935047,
               "wilson": {
                 "win": 634,
-                "n": 5757,
-                "lower": 0.10229879629828986,
-                "value": 10.229879629828986
+                "n": 5758,
+                "lower": 0.10228095501316846,
+                "value": 10.228095501316846
               },
-              "pValue": 0.8260275055270612,
+              "pValue": 0.8272299656108505,
               "fairSim": {
-                "n": 5757,
+                "n": 5758,
                 "p": 0.11397342976290345,
                 "trials": 10000,
-                "low95": 609,
-                "high95": 703,
+                "low95": 610,
+                "high95": 704,
                 "median": 656
               }
             },
             "groupB": {
-              "validN": 5757,
+              "validN": 5758,
               "wins": 661,
-              "rate": 0.11481674483237797,
-              "diffPctPts": 0.08433150694745206,
-              "avgMainHits": 0.6407851311446934,
+              "rate": 0.1147968044459882,
+              "diffPctPts": 0.08233746830847433,
+              "avgMainHits": 0.640673845085099,
               "wilson": {
                 "win": 661,
-                "n": 5757,
-                "lower": 0.10683722812092211,
-                "value": 10.683722812092212
+                "n": 5758,
+                "lower": 0.10681859331788533,
+                "value": 10.681859331788534
               },
-              "pValue": 0.4263107785207378,
+              "pValue": 0.4281676660427461,
               "fairSim": {
-                "n": 5757,
+                "n": 5758,
                 "p": 0.11397342976290345,
                 "trials": 10000,
-                "low95": 609,
-                "high95": 703,
+                "low95": 610,
+                "high95": 704,
                 "median": 656
               }
             },
             "either": {
-              "validN": 5757,
+              "validN": 5758,
               "wins": 1268,
               "bothWins": 27,
-              "rate": 0.2202536043077992,
-              "diffPctPts": -0.23090393074760018,
-              "pValue": 0.6680906424722697,
+              "rate": 0.22021535255296978,
+              "diffPctPts": -0.23472910623054122,
+              "pValue": 0.6706390289928961,
               "fairSim": {
-                "n": 5757,
+                "n": 5758,
                 "p": 0.2225626436152752,
                 "trials": 10000,
-                "low95": 1221,
+                "low95": 1220,
                 "high95": 1343,
                 "median": 1281
               }
             },
             "financials": {
-              "lockedTheoreticalCost": 575700,
-              "settleableCost": 448900,
+              "lockedTheoreticalCost": 575800,
+              "settleableCost": 449000,
               "totalReturn": 0,
-              "netTotal": -448900,
+              "netTotal": -449000,
               "roiPct": -100,
-              "settledCount": 4489,
+              "settledCount": 4490,
               "pendingPayoutCount": 1268,
               "awaitingDrawCount": 0,
               "profitablePeriods": 0,
-              "maxDrawdown": 448900,
+              "maxDrawdown": 449000,
               "maxLosingStreak": 42,
               "meanNet": -100,
               "medianNet": -100,
@@ -31071,7 +31084,8 @@
                 -448600,
                 -448700,
                 -448800,
-                -448900
+                -448900,
+                -449000
               ]
             }
           },
@@ -31079,17 +31093,17 @@
             "totalRecords": 1152,
             "groupA": {
               "validN": 1152,
-              "wins": 116,
-              "rate": 0.10069444444444445,
-              "diffPctPts": -1.3278985318459002,
-              "avgMainHits": 0.6180555555555556,
+              "wins": 115,
+              "rate": 0.0998263888888889,
+              "diffPctPts": -1.4147040874014554,
+              "avgMainHits": 0.6163194444444444,
               "wilson": {
-                "win": 116,
+                "win": 115,
                 "n": 1152,
-                "lower": 0.08462262022329448,
-                "value": 8.462262022329448
+                "lower": 0.08382363797387307,
+                "value": 8.382363797387308
               },
-              "pValue": 0.93048458002896,
+              "pValue": 0.9424576373239865,
               "fairSim": {
                 "n": 1152,
                 "p": 0.11397342976290345,
@@ -31104,7 +31118,7 @@
               "wins": 140,
               "rate": 0.12152777777777778,
               "diffPctPts": 0.7554348014874326,
-              "avgMainHits": 0.6614583333333334,
+              "avgMainHits": 0.6605902777777778,
               "wilson": {
                 "win": 140,
                 "n": 1152,
@@ -31123,11 +31137,11 @@
             },
             "either": {
               "validN": 1152,
-              "wins": 253,
+              "wins": 252,
               "bothWins": 3,
-              "rate": 0.21961805555555555,
-              "diffPctPts": -0.2944588059719644,
-              "pValue": 0.6062645258995378,
+              "rate": 0.21875,
+              "diffPctPts": -0.38126436152751964,
+              "pValue": 0.6333390171550233,
               "fairSim": {
                 "n": 1152,
                 "p": 0.2225626436152752,
@@ -31139,15 +31153,15 @@
             },
             "financials": {
               "lockedTheoreticalCost": 115200,
-              "settleableCost": 89900,
+              "settleableCost": 90000,
               "totalReturn": 0,
-              "netTotal": -89900,
+              "netTotal": -90000,
               "roiPct": -100,
-              "settledCount": 899,
-              "pendingPayoutCount": 253,
+              "settledCount": 900,
+              "pendingPayoutCount": 252,
               "awaitingDrawCount": 0,
               "profitablePeriods": 0,
-              "maxDrawdown": 89900,
+              "maxDrawdown": 90000,
               "maxLosingStreak": 19,
               "meanNet": -100,
               "medianNet": -100,
@@ -32052,11 +32066,40 @@
                 -89600,
                 -89700,
                 -89800,
-                -89900
+                -89900,
+                -90000
               ]
             }
           },
           "recentSampleRecords": [
+            {
+              "period": "115000314",
+              "drawDate": "2026-12-29",
+              "throughDate": "2026-12-28",
+              "pairA": {
+                "main": [
+                  5,
+                  6,
+                  12,
+                  17,
+                  34
+                ]
+              },
+              "pairB": {
+                "main": [
+                  1,
+                  28,
+                  32,
+                  37,
+                  39
+                ]
+              },
+              "mainHitsA": 0,
+              "tierA": "未中",
+              "mainHitsB": 0,
+              "tierB": "未中",
+              "eitherWon": false
+            },
             {
               "period": "115000313",
               "drawDate": "2026-12-28",
@@ -33706,34 +33749,6 @@
               "mainHitsA": 1,
               "tierA": "未中",
               "mainHitsB": 0,
-              "tierB": "未中",
-              "eitherWon": false
-            },
-            {
-              "period": "115000254",
-              "drawDate": "2026-10-20",
-              "throughDate": "2026-10-19",
-              "pairA": {
-                "main": [
-                  2,
-                  5,
-                  8,
-                  23,
-                  34
-                ]
-              },
-              "pairB": {
-                "main": [
-                  7,
-                  25,
-                  35,
-                  37,
-                  38
-                ]
-              },
-              "mainHitsA": 0,
-              "tierA": "未中",
-              "mainHitsB": 1,
               "tierB": "未中",
               "eitherWon": false
             }
