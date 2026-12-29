@@ -5,7 +5,7 @@
     "威力彩 官方 API 採集受阻（HTTP 403），未繞過限制。",
     "大樂透 官方 API 採集受阻（HTTP 403），未繞過限制。",
     "今彩539 官方 API 採集受阻（HTTP 403），未繞過限制。",
-    "已改採公開二手來源交叉核實備援（pilio + oomao + lotto-8，新增 2 期，0 衝突）；官方每注獎金待核。"
+    "已改採公開二手來源交叉核實備援（pilio + oomao + lotto-8，新增 0 期，0 衝突）；官方每注獎金待核。"
   ],
   "cards": {
     "0": {
@@ -41,7 +41,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T13:22:49.651Z",
+          "latestBatchAtUtc": "2026-12-29T20:57:23.240Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckMismatches": 0,
@@ -1613,7 +1613,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T13:22:49.651Z",
+          "latestBatchAtUtc": "2026-12-29T20:57:23.240Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckMismatches": 0,
@@ -3246,7 +3246,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T13:22:49.651Z",
+          "latestBatchAtUtc": "2026-12-29T20:57:23.240Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckMismatches": 0,
@@ -4597,7 +4597,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T13:22:49.651Z",
+          "latestBatchAtUtc": "2026-12-29T20:57:23.240Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckMismatches": 0,
@@ -5241,7 +5241,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T13:22:49.651Z",
+          "latestBatchAtUtc": "2026-12-29T20:57:23.240Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckMismatches": 0,
@@ -5915,7 +5915,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T13:22:49.651Z",
+          "latestBatchAtUtc": "2026-12-29T20:57:23.240Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckMismatches": 0,
