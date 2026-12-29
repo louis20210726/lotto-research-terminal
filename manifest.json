@@ -1,20 +1,20 @@
 {
-  "releaseId": "rel-20261228-c57f1b1013",
-  "contentDigest": "c57f1b1013a04c42d11db35456fcf4d8cb7e28102f64c3726f8d9da7cd384270",
-  "publishedAtTaipei": "2026-12-28T21:34:37+08:00",
-  "publishedAtUtc": "2026-12-28T13:34:37.015Z",
+  "releaseId": "rel-20261229-9231c5d281",
+  "contentDigest": "9231c5d2812e148581a72bb76790451529f436473926e65a5edbc6b0b98db254",
+  "publishedAtTaipei": "2026-12-29T08:15:37+08:00",
+  "publishedAtUtc": "2026-12-29T00:15:37.358Z",
   "modelVersion": "v5-rebuild-1.0",
   "v8Computed": true,
-  "basePath": "./releases/rel-20261228-c57f1b1013",
+  "basePath": "./releases/rel-20261229-9231c5d281",
   "files": {
-    "data": "releases/rel-20261228-c57f1b1013/data.json",
-    "lab": "releases/rel-20261228-c57f1b1013/lab.json",
-    "reviews": "releases/rel-20261228-c57f1b1013/reviews.json",
-    "v8": "releases/rel-20261228-c57f1b1013/v8.json",
+    "data": "releases/rel-20261229-9231c5d281/data.json",
+    "lab": "releases/rel-20261229-9231c5d281/lab.json",
+    "reviews": "releases/rel-20261229-9231c5d281/reviews.json",
+    "v8": "releases/rel-20261229-9231c5d281/v8.json",
     "history": {
-      "0": "releases/rel-20261228-c57f1b1013/draws-0.json",
-      "1": "releases/rel-20261228-c57f1b1013/draws-1.json",
-      "2": "releases/rel-20261228-c57f1b1013/draws-2.json"
+      "0": "releases/rel-20261229-9231c5d281/draws-0.json",
+      "1": "releases/rel-20261229-9231c5d281/draws-1.json",
+      "2": "releases/rel-20261229-9231c5d281/draws-2.json"
     }
   },
   "cutoffs": {
