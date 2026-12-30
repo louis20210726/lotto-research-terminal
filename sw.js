@@ -1,5 +1,5 @@
 // 樂透研究室 Service Worker：網路優先（Network-First）＋ 離線快取回退
-const CACHE_NAME = 'lotto-research-pwa-v5';
+const CACHE_NAME = 'lotto-research-pwa-v6';
 const APP_SHELL = [
   './',
   './index.html',
@@ -33,11 +33,15 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // 全站採網路優先，確保最新鎖單與開獎快照即時更新；離線或網路不穩時自動回退快取
+  // manifest.json 一律強制 no-store 穿透快取，確保即時同步最新快照
+  const fetchReq = url.pathname.endsWith('/manifest.json')
+    ? new Request(req, { cache: 'no-store' })
+    : req;
+
   event.respondWith(
-    fetch(req)
+    fetch(fetchReq)
       .then((res) => {
-        if (res && res.ok) {
+        if (res && res.ok && !url.pathname.endsWith('/manifest.json')) {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
         }

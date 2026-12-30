@@ -120,7 +120,7 @@ async function fetchJson(relPath) {
 
 async function loadInitialData() {
   try {
-    const manifest = await fetchJson('manifest.json');
+    const manifest = await fetchJson(`manifest.json?t=${Date.now()}`);
     state.manifest = manifest;
     const reqs = [
       fetchJson(manifest.files.data),
@@ -1209,10 +1209,10 @@ initTheme();
 loadInitialData();
 
 let lastSyncAt = Date.now();
-function refreshIfNewRelease() {
-  if (Date.now() - lastSyncAt < 30000) return;
+function refreshIfNewRelease(forceCheck = false) {
+  if (!forceCheck && Date.now() - lastSyncAt < 15000) return;
   lastSyncAt = Date.now();
-  fetchJson('manifest.json')
+  fetchJson(`manifest.json?t=${Date.now()}`)
     .then((latest) => {
       if (!state.manifest || latest.releaseId !== state.manifest.releaseId || latest.contentDigest !== state.manifest.contentDigest) {
         loadInitialData();
@@ -1221,14 +1221,18 @@ function refreshIfNewRelease() {
     .catch(() => {});
 }
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible') refreshIfNewRelease();
+  if (document.visibilityState === 'visible') refreshIfNewRelease(true);
 });
+window.addEventListener('focus', () => refreshIfNewRelease(true));
 window.addEventListener('pageshow', (e) => {
-  if (e.persisted) refreshIfNewRelease();
+  if (e.persisted) refreshIfNewRelease(true);
 });
+setInterval(() => {
+  if (document.visibilityState === 'visible') refreshIfNewRelease(false);
+}, 60000);
 
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+    navigator.serviceWorker.register('./sw.js').then((reg) => reg.update().catch(() => {})).catch(() => {});
   });
 }
