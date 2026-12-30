@@ -41,7 +41,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-30T06:26:20.159Z",
+          "latestBatchAtUtc": "2026-12-30T11:35:56.613Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckedNfd": 0,
@@ -1503,14 +1503,14 @@
           "bothWon": false
         },
         "amounts": {
-          "fullyPriced": false,
+          "fullyPriced": true,
           "theoreticalCost": 200,
-          "settleableCost": 0,
+          "settleableCost": 200,
           "groupA": 0,
-          "groupB": null,
-          "totalReturn": null,
-          "netAmount": null,
-          "wonButNegativeNet": false
+          "groupB": 100,
+          "totalReturn": 100,
+          "netAmount": -100,
+          "wonButNegativeNet": true
         }
       },
       "formalSummary": {
@@ -1542,21 +1542,23 @@
           "zone2HitsB": 1,
           "financials": {
             "lockedTheoreticalCost": 200,
-            "settleableCost": 0,
-            "totalReturn": 0,
-            "netTotal": null,
-            "roiPct": null,
-            "settledCount": 0,
-            "pendingPayoutCount": 1,
+            "settleableCost": 200,
+            "totalReturn": 100,
+            "netTotal": -100,
+            "roiPct": -50,
+            "settledCount": 1,
+            "pendingPayoutCount": 0,
             "awaitingDrawCount": 0,
             "profitablePeriods": 0,
-            "maxDrawdown": 0,
+            "maxDrawdown": 100,
             "maxLosingStreak": 0,
-            "meanNet": null,
-            "medianNet": null,
-            "maxSingleReturn": 0,
-            "topPrizeSharePct": null,
-            "cumulativeSeries": []
+            "meanNet": -100,
+            "medianNet": -100,
+            "maxSingleReturn": 100,
+            "topPrizeSharePct": 100,
+            "cumulativeSeries": [
+              -100
+            ]
           }
         },
         "fullForward": {
@@ -1587,21 +1589,23 @@
           "zone2HitsB": 1,
           "financials": {
             "lockedTheoreticalCost": 200,
-            "settleableCost": 0,
-            "totalReturn": 0,
-            "netTotal": null,
-            "roiPct": null,
-            "settledCount": 0,
-            "pendingPayoutCount": 1,
+            "settleableCost": 200,
+            "totalReturn": 100,
+            "netTotal": -100,
+            "roiPct": -50,
+            "settledCount": 1,
+            "pendingPayoutCount": 0,
             "awaitingDrawCount": 0,
             "profitablePeriods": 0,
-            "maxDrawdown": 0,
+            "maxDrawdown": 100,
             "maxLosingStreak": 0,
-            "meanNet": null,
-            "medianNet": null,
-            "maxSingleReturn": 0,
-            "topPrizeSharePct": null,
-            "cumulativeSeries": []
+            "meanNet": -100,
+            "medianNet": -100,
+            "maxSingleReturn": 100,
+            "topPrizeSharePct": 100,
+            "cumulativeSeries": [
+              -100
+            ]
           }
         }
       }
@@ -1654,7 +1658,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-30T06:26:20.159Z",
+          "latestBatchAtUtc": "2026-12-30T11:35:56.613Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckedNfd": 69,
@@ -3333,7 +3337,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-30T06:26:20.159Z",
+          "latestBatchAtUtc": "2026-12-30T11:35:56.613Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckedNfd": 69,
@@ -3388,9 +3392,9 @@
       },
       "schedule": {
         "gameId": 2,
-        "canLock": true,
-        "status": "computable",
-        "reason": "符合事前鎖號條件",
+        "canLock": false,
+        "status": "missed_cutoff",
+        "reason": "已達或超過截止時刻（台北 2026-12-30 19:00:00），禁止新建正式鎖",
         "throughDate": "2026-12-29",
         "scheduledDate": "2026-12-30",
         "originalScheduledDate": "2026-12-30",
@@ -4730,7 +4734,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-30T06:26:20.159Z",
+          "latestBatchAtUtc": "2026-12-30T11:35:56.613Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckedNfd": 0,
@@ -5415,7 +5419,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-30T06:26:20.159Z",
+          "latestBatchAtUtc": "2026-12-30T11:35:56.613Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckedNfd": 69,
@@ -6135,7 +6139,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-30T06:26:20.159Z",
+          "latestBatchAtUtc": "2026-12-30T11:35:56.613Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckedNfd": 69,

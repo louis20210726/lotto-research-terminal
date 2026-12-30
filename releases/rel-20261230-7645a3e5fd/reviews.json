@@ -1,24 +1,25 @@
 {
   "overallFinancials": {
     "lockedTheoreticalCost": 900,
-    "settleableCost": 300,
-    "totalReturn": 0,
-    "netTotal": -300,
-    "roiPct": -100,
-    "settledCount": 3,
-    "pendingPayoutCount": 1,
+    "settleableCost": 500,
+    "totalReturn": 100,
+    "netTotal": -400,
+    "roiPct": -80,
+    "settledCount": 4,
+    "pendingPayoutCount": 0,
     "awaitingDrawCount": 3,
     "profitablePeriods": 0,
-    "maxDrawdown": 300,
+    "maxDrawdown": 400,
     "maxLosingStreak": 3,
     "meanNet": -100,
     "medianNet": -100,
-    "maxSingleReturn": 0,
-    "topPrizeSharePct": null,
+    "maxSingleReturn": 100,
+    "topPrizeSharePct": 100,
     "cumulativeSeries": [
       -100,
       -200,
-      -300
+      -300,
+      -400
     ]
   },
   "awaitingBudget": 400,
@@ -26,145 +27,150 @@
     "7": {
       "days": 7,
       "cardCount": 7,
-      "settledCount": 3,
+      "settledCount": 4,
       "awaitingDrawCount": 3,
-      "pendingPayoutCount": 1,
+      "pendingPayoutCount": 0,
       "financials": {
         "lockedTheoreticalCost": 900,
-        "settleableCost": 300,
-        "totalReturn": 0,
-        "netTotal": -300,
-        "roiPct": -100,
-        "settledCount": 3,
-        "pendingPayoutCount": 1,
+        "settleableCost": 500,
+        "totalReturn": 100,
+        "netTotal": -400,
+        "roiPct": -80,
+        "settledCount": 4,
+        "pendingPayoutCount": 0,
         "awaitingDrawCount": 3,
         "profitablePeriods": 0,
-        "maxDrawdown": 300,
+        "maxDrawdown": 400,
         "maxLosingStreak": 3,
         "meanNet": -100,
         "medianNet": -100,
-        "maxSingleReturn": 0,
-        "topPrizeSharePct": null,
+        "maxSingleReturn": 100,
+        "topPrizeSharePct": 100,
         "cumulativeSeries": [
           -100,
           -200,
-          -300
+          -300,
+          -400
         ]
       }
     },
     "30": {
       "days": 30,
       "cardCount": 7,
-      "settledCount": 3,
+      "settledCount": 4,
       "awaitingDrawCount": 3,
-      "pendingPayoutCount": 1,
+      "pendingPayoutCount": 0,
       "financials": {
         "lockedTheoreticalCost": 900,
-        "settleableCost": 300,
-        "totalReturn": 0,
-        "netTotal": -300,
-        "roiPct": -100,
-        "settledCount": 3,
-        "pendingPayoutCount": 1,
+        "settleableCost": 500,
+        "totalReturn": 100,
+        "netTotal": -400,
+        "roiPct": -80,
+        "settledCount": 4,
+        "pendingPayoutCount": 0,
         "awaitingDrawCount": 3,
         "profitablePeriods": 0,
-        "maxDrawdown": 300,
+        "maxDrawdown": 400,
         "maxLosingStreak": 3,
         "meanNet": -100,
         "medianNet": -100,
-        "maxSingleReturn": 0,
-        "topPrizeSharePct": null,
+        "maxSingleReturn": 100,
+        "topPrizeSharePct": 100,
         "cumulativeSeries": [
           -100,
           -200,
-          -300
+          -300,
+          -400
         ]
       }
     },
     "90": {
       "days": 90,
       "cardCount": 7,
-      "settledCount": 3,
+      "settledCount": 4,
       "awaitingDrawCount": 3,
-      "pendingPayoutCount": 1,
+      "pendingPayoutCount": 0,
       "financials": {
         "lockedTheoreticalCost": 900,
-        "settleableCost": 300,
-        "totalReturn": 0,
-        "netTotal": -300,
-        "roiPct": -100,
-        "settledCount": 3,
-        "pendingPayoutCount": 1,
+        "settleableCost": 500,
+        "totalReturn": 100,
+        "netTotal": -400,
+        "roiPct": -80,
+        "settledCount": 4,
+        "pendingPayoutCount": 0,
         "awaitingDrawCount": 3,
         "profitablePeriods": 0,
-        "maxDrawdown": 300,
+        "maxDrawdown": 400,
         "maxLosingStreak": 3,
         "meanNet": -100,
         "medianNet": -100,
-        "maxSingleReturn": 0,
-        "topPrizeSharePct": null,
+        "maxSingleReturn": 100,
+        "topPrizeSharePct": 100,
         "cumulativeSeries": [
           -100,
           -200,
-          -300
+          -300,
+          -400
         ]
       }
     },
     "180": {
       "days": 180,
       "cardCount": 7,
-      "settledCount": 3,
+      "settledCount": 4,
       "awaitingDrawCount": 3,
-      "pendingPayoutCount": 1,
+      "pendingPayoutCount": 0,
       "financials": {
         "lockedTheoreticalCost": 900,
-        "settleableCost": 300,
-        "totalReturn": 0,
-        "netTotal": -300,
-        "roiPct": -100,
-        "settledCount": 3,
-        "pendingPayoutCount": 1,
+        "settleableCost": 500,
+        "totalReturn": 100,
+        "netTotal": -400,
+        "roiPct": -80,
+        "settledCount": 4,
+        "pendingPayoutCount": 0,
         "awaitingDrawCount": 3,
         "profitablePeriods": 0,
-        "maxDrawdown": 300,
+        "maxDrawdown": 400,
         "maxLosingStreak": 3,
         "meanNet": -100,
         "medianNet": -100,
-        "maxSingleReturn": 0,
-        "topPrizeSharePct": null,
+        "maxSingleReturn": 100,
+        "topPrizeSharePct": 100,
         "cumulativeSeries": [
           -100,
           -200,
-          -300
+          -300,
+          -400
         ]
       }
     },
     "365": {
       "days": 365,
       "cardCount": 7,
-      "settledCount": 3,
+      "settledCount": 4,
       "awaitingDrawCount": 3,
-      "pendingPayoutCount": 1,
+      "pendingPayoutCount": 0,
       "financials": {
         "lockedTheoreticalCost": 900,
-        "settleableCost": 300,
-        "totalReturn": 0,
-        "netTotal": -300,
-        "roiPct": -100,
-        "settledCount": 3,
-        "pendingPayoutCount": 1,
+        "settleableCost": 500,
+        "totalReturn": 100,
+        "netTotal": -400,
+        "roiPct": -80,
+        "settledCount": 4,
+        "pendingPayoutCount": 0,
         "awaitingDrawCount": 3,
         "profitablePeriods": 0,
-        "maxDrawdown": 300,
+        "maxDrawdown": 400,
         "maxLosingStreak": 3,
         "meanNet": -100,
         "medianNet": -100,
-        "maxSingleReturn": 0,
-        "topPrizeSharePct": null,
+        "maxSingleReturn": 100,
+        "topPrizeSharePct": 100,
         "cumulativeSeries": [
           -100,
           -200,
-          -300
+          -300,
+          -400
         ]
       }
     }
@@ -181,21 +187,23 @@
       "winsEither": 1,
       "financials": {
         "lockedTheoreticalCost": 400,
-        "settleableCost": 0,
-        "totalReturn": 0,
-        "netTotal": null,
-        "roiPct": null,
-        "settledCount": 0,
-        "pendingPayoutCount": 1,
+        "settleableCost": 200,
+        "totalReturn": 100,
+        "netTotal": -100,
+        "roiPct": -50,
+        "settledCount": 1,
+        "pendingPayoutCount": 0,
         "awaitingDrawCount": 1,
         "profitablePeriods": 0,
-        "maxDrawdown": 0,
+        "maxDrawdown": 100,
         "maxLosingStreak": 0,
-        "meanNet": null,
-        "medianNet": null,
-        "maxSingleReturn": 0,
-        "topPrizeSharePct": null,
-        "cumulativeSeries": []
+        "meanNet": -100,
+        "medianNet": -100,
+        "maxSingleReturn": 100,
+        "topPrizeSharePct": 100,
+        "cumulativeSeries": [
+          -100
+        ]
       }
     },
     "1": {
@@ -289,21 +297,23 @@
       "zone2HitsB": 1,
       "financials": {
         "lockedTheoreticalCost": 200,
-        "settleableCost": 0,
-        "totalReturn": 0,
-        "netTotal": null,
-        "roiPct": null,
-        "settledCount": 0,
-        "pendingPayoutCount": 1,
+        "settleableCost": 200,
+        "totalReturn": 100,
+        "netTotal": -100,
+        "roiPct": -50,
+        "settledCount": 1,
+        "pendingPayoutCount": 0,
         "awaitingDrawCount": 0,
         "profitablePeriods": 0,
-        "maxDrawdown": 0,
+        "maxDrawdown": 100,
         "maxLosingStreak": 0,
-        "meanNet": null,
-        "medianNet": null,
-        "maxSingleReturn": 0,
-        "topPrizeSharePct": null,
-        "cumulativeSeries": []
+        "meanNet": -100,
+        "medianNet": -100,
+        "maxSingleReturn": 100,
+        "topPrizeSharePct": 100,
+        "cumulativeSeries": [
+          -100
+        ]
       }
     },
     "1": {
@@ -532,8 +542,8 @@
         0.31343283582089554
       ],
       "snapshotSha256": "e91e5d5147ab0ddb89eeea9b00050735666a3068b1db2569569be9397cb920c3",
-      "lifecycleState": "matched_pending_payout",
-      "wallGroup": "matched_pending_payout",
+      "lifecycleState": "reviewed",
+      "wallGroup": "settled",
       "result": {
         "period": "115000104",
         "drawDate": "2026-12-28",
@@ -573,16 +583,16 @@
         "bothWon": false
       },
       "amounts": {
-        "fullyPriced": false,
+        "fullyPriced": true,
         "theoreticalCost": 200,
-        "settleableCost": 0,
+        "settleableCost": 200,
         "groupA": 0,
-        "groupB": null,
-        "totalReturn": null,
-        "netAmount": null,
-        "wonButNegativeNet": false
+        "groupB": 100,
+        "totalReturn": 100,
+        "netAmount": -100,
+        "wonButNegativeNet": true
       },
-      "reviewSummary": "第115000104期，A 命中1顆、未中，B 命中1顆、普獎。本期獎金待核。近1期 A 中0、B 中1。本輪對照1/100（第 1 輪），前瞻配對尚未滿 100 期，維持現行法 0。下期先檢查補核本期官方每注獎金並確認不重複計成本。",
+      "reviewSummary": "第115000104期，A 命中1顆、未中，B 命中1顆、普獎。本期淨額 NT$-100（中獎但本期淨額為負）。近1期 A 中0、B 中1。本輪對照1/100（第 1 輪），前瞻配對尚未滿 100 期，維持現行法 0。下期先檢查核對下期官方開獎排程、截止時刻與無缺期後事前鎖單。",
       "reviewFacts": {
         "section1_meta": {
           "gameId": 0,
@@ -671,18 +681,18 @@
               "value": 11.50810300560707,
               "source": "recent_history_backtest"
             },
-            "amount": null
+            "amount": 100
           }
         },
         "section3_accounting": {
           "eitherWon": true,
           "bothWon": false,
-          "fullyPriced": false,
+          "fullyPriced": true,
           "theoreticalCost": 200,
-          "totalReturn": null,
-          "netAmount": null,
-          "wonButNegativeNet": false,
-          "note": null
+          "totalReturn": 100,
+          "netAmount": -100,
+          "wonButNegativeNet": true,
+          "note": "中獎但本期淨額為負"
         },
         "section4_preDrawRanks": {
           "throughDate": "2026-12-24",
@@ -768,16 +778,16 @@
         },
         "section5_diagnosis": [
           {
-            "code": "D3",
-            "label": "獎金口徑或核價缺漏",
-            "evidence": "本期含中獎但官方每注金額待核實，尚未計入已結算損益"
+            "code": "V",
+            "label": "公平抽取下可見的自然波動",
+            "evidence": "輸入、鎖定與核價核對無異常，屬公平抽取下正常波動"
           }
         ],
         "section6_nextAction": {
-          "action": "補核本期官方每注獎金並確認不重複計成本",
+          "action": "核對下期官方開獎排程、截止時刻與無缺期後事前鎖單",
           "noAdHocTuningConfirmed": true
         },
-        "section7_summaryText": "第115000104期，A 命中1顆、未中，B 命中1顆、普獎。本期獎金待核。近1期 A 中0、B 中1。本輪對照1/100（第 1 輪），前瞻配對尚未滿 100 期，維持現行法 0。下期先檢查補核本期官方每注獎金並確認不重複計成本。"
+        "section7_summaryText": "第115000104期，A 命中1顆、未中，B 命中1顆、普獎。本期淨額 NT$-100（中獎但本期淨額為負）。近1期 A 中0、B 中1。本輪對照1/100（第 1 輪），前瞻配對尚未滿 100 期，維持現行法 0。下期先檢查核對下期官方開獎排程、截止時刻與無缺期後事前鎖單。"
       }
     },
     {
@@ -1176,7 +1186,7 @@
       ],
       "weightsZone2": null,
       "snapshotSha256": "4af7e4bb67fb6d3e94e3c1d57672485e25c6dafce573b3a1618d4ab1ad526a8a",
-      "lifecycleState": "pre_locked",
+      "lifecycleState": "awaiting_draw",
       "wallGroup": "awaiting_draw",
       "result": null,
       "amounts": null,
