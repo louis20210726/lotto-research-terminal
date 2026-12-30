@@ -118,7 +118,7 @@ async function fetchJson(relPath) {
   return res.json();
 }
 
-async function loadInitialData() {
+async function loadInitialData(retryCount = 0) {
   try {
     const manifest = await fetchJson(`manifest.json?t=${Date.now()}`);
     state.manifest = manifest;
@@ -143,8 +143,12 @@ async function loadInitialData() {
     if (updEl) updEl.textContent = fmtTaipeiTag(manifest.publishedAtTaipei);
     renderTerminal();
   } catch (err) {
+    if (retryCount < 1) {
+      setTimeout(() => loadInitialData(retryCount + 1), 400);
+      return;
+    }
     const root = document.getElementById('terminal-root');
-    if (root) root.innerHTML = `<div class="card"><div class="empty-state">載入失敗：${esc(err.message)}</div></div>`;
+    if (root) root.innerHTML = `<div class="card"><div class="empty-state">載入失敗：${esc(err.message)} <button type="button" class="btn-sm" onclick="location.reload()">重試</button></div></div>`;
   }
 }
 
