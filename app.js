@@ -855,7 +855,7 @@ function renderRulesSection() {
       <div class="fold-body">
         <div class="btn-row" style="margin-bottom:6px">
           ${state.globalGame === 'all' ? [0, 1, 2].map((id) => `<button type="button" class="btn-sm ${gid === id ? 'is-active' : ''}" data-action="rule-game" data-game="${id}">${esc(GAME_NAMES[id])}</button>`).join('') : ''}
-          ${['all', 'A', 'B', 'C', 'D', 'E'].map((grp) => `<button type="button" class="btn-sm ${state.ruleGroup === grp ? 'is-active' : ''}" data-action="rule-group" data-group="${grp}">${grp === 'all' ? `全${perGameCnt}` : grp === 'E' ? 'E物理' : `${grp}類`}</button>`).join('')}
+          ${['all', 'A', 'B', 'C', 'D', 'E', 'F'].map((grp) => `<button type="button" class="btn-sm ${state.ruleGroup === grp ? 'is-active' : ''}" data-action="rule-group" data-group="${grp}">${grp === 'all' ? `全${perGameCnt}` : grp === 'E' ? 'E物理' : grp === 'F' ? 'F複雜' : `${grp}類`}</button>`).join('')}
         </div>
         <div class="table-wrap">
           <table>
@@ -888,7 +888,7 @@ function renderRulesSection() {
 }
 
 // =========================================================================
-// 9. 歷史資料核實、開獎搜尋與球號排行（預設收合）
+// 9. 歷史資料核實、多源共識品質與開獎搜尋（預設收合）
 // =========================================================================
 function renderHistorySection() {
   const gid = activeSingleGame('historyGameId');
@@ -935,17 +935,37 @@ function renderHistorySection() {
     const provRows = [0, 1, 2].map((id) => {
       const cp = state.data.cards[id].completeness;
       const pv = cp.provenance || {};
-      return `<tr><td><strong>${esc(GAME_NAMES[id])}</strong></td><td class="num">${cp.dedupedCount.toLocaleString('en-US')}</td><td class="num">${esc(cp.firstDate)}～${esc(cp.lastDate)}</td><td class="num">${pv.crossCheckMismatches ?? 0}</td><td><span class="status-chip ${cp.payoutVerifiableCount > 0 ? 'ok' : 'warn'}">${cp.payoutVerifiableCount > 0 ? '已核' : '待核'}</span></td></tr>`;
+      const dq = cp.dataQuality || {};
+      const srcTxt = dq.sourcesHealthyCount != null
+        ? `${dq.sourcesHealthyCount}/${dq.sourcesConfigured}源`
+        : `${dq.sourcesConfigured || 3}源`;
+      const gradeChip = dq.qualityGrade === 'A_MULTI_SOURCE_CLEAN'
+        ? '<span class="status-chip ok">A級</span>'
+        : '<span class="status-chip warn">待查</span>';
+      return `<tr>
+        <td><strong>${esc(GAME_NAMES[id])}</strong></td>
+        <td class="num">${cp.dedupedCount.toLocaleString('en-US')}</td>
+        <td class="num">${esc(cp.firstDate)}～${esc(cp.lastDate)}</td>
+        <td class="num">${srcTxt}</td>
+        <td class="num">${pv.crossCheckMismatches ?? 0}</td>
+        <td>${gradeChip}</td>
+      </tr>`;
     }).join('');
+
+    const curDq = comp.dataQuality || {};
+    const dqNote = curDq.collectorVersion
+      ? `<p class="note-line">採集辨識引擎：${esc(curDq.collectorVersion)} · 跨年期號轉折核驗 ${curDq.crossYearTransitionsChecked ?? 0} 次 · 待覆核單源 ${curDq.pendingSingleSourceCount ?? 0} 期 · 原始落球序：${curDq.rawOrderTrueDrawAvailable ? '原生未排序' : '二手已排序（H58 標記待官方資料）'}。</p>`
+      : '';
 
     bodyHtml = `
       <div class="fold-body">
         <div class="table-wrap" style="margin-bottom:6px">
           <table>
-            <thead><tr><th>彩種</th><th class="num">期數</th><th class="num">歷史區間</th><th class="num">衝突</th><th>官方派彩</th></tr></thead>
+            <thead><tr><th>彩種</th><th class="num">期數</th><th class="num">歷史區間</th><th class="num">共識源</th><th class="num">衝突</th><th>品質</th></tr></thead>
             <tbody>${provRows}</tbody>
           </table>
         </div>
+        ${dqNote}
         ${state.globalGame === 'all' ? `<div class="seg-bar">${[0, 1, 2].map((id) => `<button type="button" class="seg-btn ${gid === id ? 'is-active' : ''}" data-action="hist-game" data-game="${id}">${esc(GAME_NAMES[id])}</button>`).join('')}</div>` : ''}
         <div class="filter-bar">
           <input id="history-search-input" type="search" placeholder="搜尋 ${esc(GAME_NAMES[gid])} 日期 / 期號 / 球號" value="${esc(state.historySearch)}" />
@@ -981,7 +1001,7 @@ function renderHistorySection() {
         <div class="fold-head">
           <div>
             <h2 class="sec-title">歷史資料與研究細節</h2>
-            <span class="sec-meta mono">多源核實 ${totalDrawsAll.toLocaleString('en-US')} 期 · 0 衝突 · 僅供研究模擬</span>
+            <span class="sec-meta mono">四源共識核實 ${totalDrawsAll.toLocaleString('en-US')} 期 · 0 衝突 · 僅供研究模擬</span>
           </div>
           <button type="button" class="btn-sm ${state.showHistorySection ? 'is-active' : ''}" data-action="toggle-history-sec">${state.showHistorySection ? '收合' : '展開查詢'}</button>
         </div>

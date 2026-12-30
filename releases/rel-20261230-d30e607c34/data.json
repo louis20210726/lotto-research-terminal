@@ -5,7 +5,7 @@
     "威力彩 官方 API 採集受阻（HTTP 403），未繞過限制。",
     "大樂透 官方 API 採集受阻（HTTP 403），未繞過限制。",
     "今彩539 官方 API 採集受阻（HTTP 403），未繞過限制。",
-    "已改採公開二手來源交叉核實備援（pilio + oomao + lotto-8，新增 0 期，0 衝突）；官方每注獎金待核。"
+    "已改採公開四源共識投票備援（pilio + oomao + lotto-8 + nfd，新增 0 期，待覆核單源 0 期，0 衝突）；官方每注獎金待核。"
   ],
   "cards": {
     "0": {
@@ -41,11 +41,52 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T21:51:23.060Z",
+          "latestBatchAtUtc": "2026-12-30T04:21:15.206Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
+          "crossCheckedNfd": 0,
           "crossCheckMismatches": 0,
           "officialApiBlockedStatus": 403
+        },
+        "dataQuality": {
+          "collectorVersion": "v8.3-quorum",
+          "sourcesConfigured": 3,
+          "sourcesHealthyCount": 3,
+          "sourceHealth": {
+            "pilio": {
+              "ok": true,
+              "count": 69,
+              "latestDate": "2026-12-28"
+            },
+            "oomao": {
+              "ok": true,
+              "count": 383,
+              "latestDate": "2026-12-28"
+            },
+            "lotto8": {
+              "ok": true,
+              "count": 23,
+              "latestDate": "2026-12-28"
+            }
+          },
+          "consensusCounts": {
+            "quorum_3plus": 23,
+            "quorum_2": 46,
+            "majority_override": 0,
+            "single_legacy": 0,
+            "split_conflict": 0,
+            "pending_second_source": 0
+          },
+          "pendingSingleSourceCount": 0,
+          "rawOrderSortedRatio": 1,
+          "rawOrderTrueDrawAvailable": false,
+          "crossYearTransitionsChecked": 3,
+          "crossYearAnomalies": [],
+          "extraScheduleCount": 0,
+          "anomalyFlags": [
+            "raw_order_sorted_by_secondary_archive"
+          ],
+          "qualityGrade": "A_MULTI_SOURCE_CLEAN"
         }
       },
       "schedule": {
@@ -1613,11 +1654,57 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T21:51:23.060Z",
+          "latestBatchAtUtc": "2026-12-30T04:21:15.206Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
+          "crossCheckedNfd": 69,
           "crossCheckMismatches": 0,
           "officialApiBlockedStatus": 403
+        },
+        "dataQuality": {
+          "collectorVersion": "v8.3-quorum",
+          "sourcesConfigured": 4,
+          "sourcesHealthyCount": 4,
+          "sourceHealth": {
+            "pilio": {
+              "ok": true,
+              "count": 69,
+              "latestDate": "2026-12-29"
+            },
+            "oomao": {
+              "ok": true,
+              "count": 424,
+              "latestDate": "2026-12-29"
+            },
+            "lotto8": {
+              "ok": true,
+              "count": 23,
+              "latestDate": "2026-12-29"
+            },
+            "nfd": {
+              "ok": true,
+              "count": 118,
+              "latestDate": "2026-12-29"
+            }
+          },
+          "consensusCounts": {
+            "quorum_3plus": 69,
+            "quorum_2": 0,
+            "majority_override": 0,
+            "single_legacy": 0,
+            "split_conflict": 0,
+            "pending_second_source": 0
+          },
+          "pendingSingleSourceCount": 0,
+          "rawOrderSortedRatio": 1,
+          "rawOrderTrueDrawAvailable": false,
+          "crossYearTransitionsChecked": 3,
+          "crossYearAnomalies": [],
+          "extraScheduleCount": 117,
+          "anomalyFlags": [
+            "raw_order_sorted_by_secondary_archive"
+          ],
+          "qualityGrade": "A_MULTI_SOURCE_CLEAN"
         }
       },
       "schedule": {
@@ -3246,11 +3333,57 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T21:51:23.060Z",
+          "latestBatchAtUtc": "2026-12-30T04:21:15.206Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
+          "crossCheckedNfd": 69,
           "crossCheckMismatches": 0,
           "officialApiBlockedStatus": 403
+        },
+        "dataQuality": {
+          "collectorVersion": "v8.3-quorum",
+          "sourcesConfigured": 4,
+          "sourcesHealthyCount": 4,
+          "sourceHealth": {
+            "pilio": {
+              "ok": true,
+              "count": 69,
+              "latestDate": "2026-12-29"
+            },
+            "oomao": {
+              "ok": true,
+              "count": 1154,
+              "latestDate": "2026-12-29"
+            },
+            "lotto8": {
+              "ok": true,
+              "count": 23,
+              "latestDate": "2026-12-29"
+            },
+            "nfd": {
+              "ok": true,
+              "count": 314,
+              "latestDate": "2026-12-29"
+            }
+          },
+          "consensusCounts": {
+            "quorum_3plus": 69,
+            "quorum_2": 0,
+            "majority_override": 0,
+            "single_legacy": 0,
+            "split_conflict": 0,
+            "pending_second_source": 0
+          },
+          "pendingSingleSourceCount": 0,
+          "rawOrderSortedRatio": 1,
+          "rawOrderTrueDrawAvailable": false,
+          "crossYearTransitionsChecked": 3,
+          "crossYearAnomalies": [],
+          "extraScheduleCount": 6,
+          "anomalyFlags": [
+            "raw_order_sorted_by_secondary_archive"
+          ],
+          "qualityGrade": "A_MULTI_SOURCE_CLEAN"
         }
       },
       "schedule": {
@@ -4597,11 +4730,52 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T21:51:23.060Z",
+          "latestBatchAtUtc": "2026-12-30T04:21:15.206Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
+          "crossCheckedNfd": 0,
           "crossCheckMismatches": 0,
           "officialApiBlockedStatus": 403
+        },
+        "dataQuality": {
+          "collectorVersion": "v8.3-quorum",
+          "sourcesConfigured": 3,
+          "sourcesHealthyCount": 3,
+          "sourceHealth": {
+            "pilio": {
+              "ok": true,
+              "count": 69,
+              "latestDate": "2026-12-28"
+            },
+            "oomao": {
+              "ok": true,
+              "count": 383,
+              "latestDate": "2026-12-28"
+            },
+            "lotto8": {
+              "ok": true,
+              "count": 23,
+              "latestDate": "2026-12-28"
+            }
+          },
+          "consensusCounts": {
+            "quorum_3plus": 23,
+            "quorum_2": 46,
+            "majority_override": 0,
+            "single_legacy": 0,
+            "split_conflict": 0,
+            "pending_second_source": 0
+          },
+          "pendingSingleSourceCount": 0,
+          "rawOrderSortedRatio": 1,
+          "rawOrderTrueDrawAvailable": false,
+          "crossYearTransitionsChecked": 3,
+          "crossYearAnomalies": [],
+          "extraScheduleCount": 0,
+          "anomalyFlags": [
+            "raw_order_sorted_by_secondary_archive"
+          ],
+          "qualityGrade": "A_MULTI_SOURCE_CLEAN"
         }
       },
       "consecutive": {
@@ -5241,11 +5415,57 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T21:51:23.060Z",
+          "latestBatchAtUtc": "2026-12-30T04:21:15.206Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
+          "crossCheckedNfd": 69,
           "crossCheckMismatches": 0,
           "officialApiBlockedStatus": 403
+        },
+        "dataQuality": {
+          "collectorVersion": "v8.3-quorum",
+          "sourcesConfigured": 4,
+          "sourcesHealthyCount": 4,
+          "sourceHealth": {
+            "pilio": {
+              "ok": true,
+              "count": 69,
+              "latestDate": "2026-12-29"
+            },
+            "oomao": {
+              "ok": true,
+              "count": 424,
+              "latestDate": "2026-12-29"
+            },
+            "lotto8": {
+              "ok": true,
+              "count": 23,
+              "latestDate": "2026-12-29"
+            },
+            "nfd": {
+              "ok": true,
+              "count": 118,
+              "latestDate": "2026-12-29"
+            }
+          },
+          "consensusCounts": {
+            "quorum_3plus": 69,
+            "quorum_2": 0,
+            "majority_override": 0,
+            "single_legacy": 0,
+            "split_conflict": 0,
+            "pending_second_source": 0
+          },
+          "pendingSingleSourceCount": 0,
+          "rawOrderSortedRatio": 1,
+          "rawOrderTrueDrawAvailable": false,
+          "crossYearTransitionsChecked": 3,
+          "crossYearAnomalies": [],
+          "extraScheduleCount": 117,
+          "anomalyFlags": [
+            "raw_order_sorted_by_secondary_archive"
+          ],
+          "qualityGrade": "A_MULTI_SOURCE_CLEAN"
         }
       },
       "consecutive": {
@@ -5915,11 +6135,57 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-29T21:51:23.060Z",
+          "latestBatchAtUtc": "2026-12-30T04:21:15.206Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
+          "crossCheckedNfd": 69,
           "crossCheckMismatches": 0,
           "officialApiBlockedStatus": 403
+        },
+        "dataQuality": {
+          "collectorVersion": "v8.3-quorum",
+          "sourcesConfigured": 4,
+          "sourcesHealthyCount": 4,
+          "sourceHealth": {
+            "pilio": {
+              "ok": true,
+              "count": 69,
+              "latestDate": "2026-12-29"
+            },
+            "oomao": {
+              "ok": true,
+              "count": 1154,
+              "latestDate": "2026-12-29"
+            },
+            "lotto8": {
+              "ok": true,
+              "count": 23,
+              "latestDate": "2026-12-29"
+            },
+            "nfd": {
+              "ok": true,
+              "count": 314,
+              "latestDate": "2026-12-29"
+            }
+          },
+          "consensusCounts": {
+            "quorum_3plus": 69,
+            "quorum_2": 0,
+            "majority_override": 0,
+            "single_legacy": 0,
+            "split_conflict": 0,
+            "pending_second_source": 0
+          },
+          "pendingSingleSourceCount": 0,
+          "rawOrderSortedRatio": 1,
+          "rawOrderTrueDrawAvailable": false,
+          "crossYearTransitionsChecked": 3,
+          "crossYearAnomalies": [],
+          "extraScheduleCount": 6,
+          "anomalyFlags": [
+            "raw_order_sorted_by_secondary_archive"
+          ],
+          "qualityGrade": "A_MULTI_SOURCE_CLEAN"
         }
       },
       "consecutive": {
