@@ -335,8 +335,47 @@ function renderPicksSection() {
       }).join('')}</div>`
     : '';
 
+  const radar = state.v8?.evOptimizer?.liveRadar;
+  let radarHtml = '';
+  if (radar && Array.isArray(radar.games)) {
+    const fmtYi = (v) => (v == null ? '永不轉正' : v >= 1e8 ? `${(v / 1e8).toFixed(2)}億` : `${Math.round(v / 1e4)}萬`);
+    const radarRows = radar.games
+      .filter((x) => gids.includes(x.gameId))
+      .map((x) => {
+        const isGo = x.signal === 'ENTER_PLUS_EV';
+        const gapTxt = x.breakEvenM18Jackpot == null ? '永不轉正' : (x.gapToPositiveEv <= 0 ? '已達標' : `差${fmtYi(x.gapToPositiveEv)}`);
+        return `
+          <tr>
+            <td><span class="game-badge g${x.gameId}">${esc(x.gameName)}</span></td>
+            <td class="num">${fmtYi(x.liveJackpotPool)}</td>
+            <td class="num ${pnlCls(x.m18AfterTaxRoiPct)}">${x.m18AfterTaxRoiPct >= 0 ? '+' : ''}${x.m18AfterTaxRoiPct.toFixed(1)}%</td>
+            <td class="num">${gapTxt}</td>
+            <td class="num"><span class="status-chip ${isGo ? 'ok' : 'warn'}">${isGo ? `進場 $${x.recommendedStakeNtd}` : '空手 $0'}</span></td>
+          </tr>`;
+      }).join('');
+    const badgeCls = radar.anyPositiveEv ? 'ok' : 'warn';
+    const badgeTxt = radar.anyPositiveEv ? `綠燈 +EV 進場 $${radar.totalRecommendedStakeNtd}` : '紅燈 止血空手 $0';
+    radarHtml = `
+      <article class="card" style="margin-bottom:8px;border-left:3px solid ${radar.anyPositiveEv ? 'var(--pos)' : 'var(--warn)'}">
+        <div class="card-header">
+          <div class="card-title-left">
+            <strong style="font-size:13px">即時頭獎 +EV 雷達（S3 止血控管）</strong>
+          </div>
+          <span class="status-chip ${badgeCls}">${badgeTxt}</span>
+        </div>
+        <div class="table-wrap" style="margin-top:4px">
+          <table>
+            <thead><tr><th>彩種</th><th class="num">即時頭獎</th><th class="num">M18 ROI</th><th class="num">距轉正</th><th class="num">實戰建議</th></tr></thead>
+            <tbody>${radarRows}</tbody>
+          </table>
+        </div>
+        <p class="note-line" style="margin-top:4px">${esc(radar.overallHeadline)}｜下表選號為研究追蹤對照鎖單，非 +EV 期不建議實際投入。</p>
+      </article>`;
+  }
+
   return `
     <section id="sec-picks" class="term-sec">
+      ${radarHtml}
       <div class="sec-bar">
         <h2 class="sec-title">本期正式選號與信心指數</h2>
         <span class="sec-meta mono">每期 2 組 · 零重疊確定性鎖單</span>
@@ -885,11 +924,19 @@ function renderRulesSection() {
     const jSuper = evo.economicsByGame?.[0]?.breakEvenStandard?.jackpotPool;
     const jSuperM18 = evo.economicsByGame?.[0]?.breakEvenAntiPop?.jackpotPool;
     const jBig = evo.economicsByGame?.[1]?.breakEvenStandard?.jackpotPool;
+    const jBigM18 = evo.economicsByGame?.[1]?.breakEvenAntiPop?.jackpotPool;
+    const histRows = (evo.historicalPlusEvScenarios || []).map((h) => `
+      <tr>
+        <td>${esc(h.label)}</td>
+        <td class="num">$${h.afterTaxEv.toFixed(1)}</td>
+        <td class="num ${pnlCls(h.expectedRoiPct)}"><strong>${h.expectedRoiPct >= 0 ? '+' : ''}${h.expectedRoiPct.toFixed(1)}%</strong></td>
+      </tr>`).join('');
+    const auditRec = evo.massiveAuditRecord;
     evoHtml = `
       <div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--border)">
         <div class="sec-bar">
-          <h3 class="sec-title" style="font-size:12px">最大淨利與回收率策略實證 (EV 閘門模式)</h3>
-          <span class="sec-meta mono">15億威力彩 M18 防平分 +${evo.rolloverAntiSplitBenchmark?.m18EvLiftVsPopularPct ?? 0}% EV</span>
+          <h3 class="sec-title" style="font-size:12px">255 組大規模實測與唯一正 EV 轉正路徑 (V8.5)</h3>
+          <span class="sec-meta mono">${auditRec ? `常態 ${auditRec.normalExTop1Profitable}/${auditRec.normalStrategiesTested} · 結構+EV ${auditRec.structuralMathematicallyPositiveEv}/${auditRec.structuralRegimesTested}` : ''}</span>
         </div>
         <div class="table-wrap">
           <table>
@@ -897,7 +944,14 @@ function renderRulesSection() {
             <tbody>${stratRows}</tbody>
           </table>
         </div>
-        <p class="note-line">稅後平分+EV 門檻：威力彩 ${jSuper ? `${(jSuper / 1e8).toFixed(2)}億` : '—'}（M18 防平分降為 ${jSuperM18 ? `${(jSuperM18 / 1e8).toFixed(2)}億` : '—'}）· 大樂透 ${jBig ? `${(jBig / 1e8).toFixed(2)}億` : '—'} · 539 稅後上限 47.92%（僅娛樂極大化固定回收）。</p>
+        ${histRows ? `
+          <div class="table-wrap" style="margin-top:6px">
+            <table>
+              <thead><tr><th>台彩真實高頭獎／春節末期均分情境（稅後＋平分）</th><th class="num">期望值</th><th class="num">預期ROI</th></tr></thead>
+              <tbody>${histRows}</tbody>
+            </table>
+          </div>` : ''}
+        <p class="note-line">稅後平分+EV 門檻：威力彩 ${jSuper ? `${(jSuper / 1e8).toFixed(2)}億` : '—'}（M18 降為 ${jSuperM18 ? `${(jSuperM18 / 1e8).toFixed(2)}億` : '—'}）· 大樂透 ${jBig ? `${(jBig / 1e8).toFixed(2)}億` : '—'}（M18 降為 ${jBigM18 ? `${(jBigM18 / 1e8).toFixed(2)}億` : '—'}）· 539 稅後上限 47.92%。</p>
       </div>`;
   }
 

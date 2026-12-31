@@ -482,7 +482,7 @@
         0.31343283582089554
       ],
       "snapshotSha256": "312f2f8f888fac132a760786ac47b408613e03715673e7d818b6693dd7d5e1c1",
-      "lifecycleState": "pre_locked",
+      "lifecycleState": "awaiting_draw",
       "wallGroup": "awaiting_draw",
       "result": null,
       "amounts": null,
@@ -1194,7 +1194,7 @@
       ],
       "weightsZone2": null,
       "snapshotSha256": "e10497ab94e2501b9df31a3252534a963059330f5ab2a51e5da32b9cffdeb314",
-      "lifecycleState": "pre_locked",
+      "lifecycleState": "awaiting_draw",
       "wallGroup": "awaiting_draw",
       "result": null,
       "amounts": null,

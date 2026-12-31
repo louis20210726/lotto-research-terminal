@@ -41,7 +41,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-31T10:52:02.194Z",
+          "latestBatchAtUtc": "2026-12-31T11:14:51.212Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckedNfd": 0,
@@ -91,9 +91,9 @@
       },
       "schedule": {
         "gameId": 0,
-        "canLock": true,
-        "status": "computable",
-        "reason": "符合事前鎖號條件",
+        "canLock": false,
+        "status": "missed_cutoff",
+        "reason": "已達或超過截止時刻（台北 2026-12-31 19:00:00），禁止新建正式鎖",
         "throughDate": "2026-12-28",
         "scheduledDate": "2026-12-31",
         "originalScheduledDate": "2026-12-31",
@@ -1658,7 +1658,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-31T10:52:02.194Z",
+          "latestBatchAtUtc": "2026-12-31T11:14:51.212Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckedNfd": 69,
@@ -3337,7 +3337,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-31T10:52:02.194Z",
+          "latestBatchAtUtc": "2026-12-31T11:14:51.212Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckedNfd": 69,
@@ -3392,9 +3392,9 @@
       },
       "schedule": {
         "gameId": 2,
-        "canLock": true,
-        "status": "computable",
-        "reason": "符合事前鎖號條件",
+        "canLock": false,
+        "status": "missed_cutoff",
+        "reason": "已達或超過截止時刻（台北 2026-12-31 19:00:00），禁止新建正式鎖",
         "throughDate": "2026-12-30",
         "scheduledDate": "2026-12-31",
         "originalScheduledDate": "2026-12-31",
@@ -4745,7 +4745,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-31T10:52:02.194Z",
+          "latestBatchAtUtc": "2026-12-31T11:14:51.212Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckedNfd": 0,
@@ -5430,7 +5430,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-31T10:52:02.194Z",
+          "latestBatchAtUtc": "2026-12-31T11:14:51.212Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckedNfd": 69,
@@ -6150,7 +6150,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-31T10:52:02.194Z",
+          "latestBatchAtUtc": "2026-12-31T11:14:51.212Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckedNfd": 69,
