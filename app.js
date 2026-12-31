@@ -870,6 +870,37 @@ function renderRulesSection() {
       </div>`;
   }
 
+  const evo = state.v8?.evOptimizer;
+  let evoHtml = '';
+  if (evo) {
+    const stratRows = evo.strategies.map((s) => `
+      <tr>
+        <td><strong>${esc(s.name.split('（')[0])}</strong></td>
+        <td class="num">${fmtMoney(s.invested)}</td>
+        <td class="num">${fmtMoney(s.returned)}</td>
+        <td class="num ${pnlCls(s.netProfit)}">${fmtSignedMoney(s.netProfit)}</td>
+        <td class="num ${pnlCls(s.roiPct)}">${s.roiPct.toFixed(1)}%</td>
+        <td class="num">${s.capitalPreservationPct.toFixed(1)}%</td>
+      </tr>`).join('');
+    const jSuper = evo.economicsByGame?.[0]?.breakEvenStandard?.jackpotPool;
+    const jSuperM18 = evo.economicsByGame?.[0]?.breakEvenAntiPop?.jackpotPool;
+    const jBig = evo.economicsByGame?.[1]?.breakEvenStandard?.jackpotPool;
+    evoHtml = `
+      <div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--border)">
+        <div class="sec-bar">
+          <h3 class="sec-title" style="font-size:12px">最大淨利與回收率策略實證 (EV 閘門模式)</h3>
+          <span class="sec-meta mono">15億威力彩 M18 防平分 +${evo.rolloverAntiSplitBenchmark?.m18EvLiftVsPopularPct ?? 0}% EV</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>策略模式</th><th class="num">投入</th><th class="num">回收</th><th class="num">淨損益</th><th class="num">ROI</th><th class="num">保本率</th></tr></thead>
+            <tbody>${stratRows}</tbody>
+          </table>
+        </div>
+        <p class="note-line">稅後平分+EV 門檻：威力彩 ${jSuper ? `${(jSuper / 1e8).toFixed(2)}億` : '—'}（M18 防平分降為 ${jSuperM18 ? `${(jSuperM18 / 1e8).toFixed(2)}億` : '—'}）· 大樂透 ${jBig ? `${(jBig / 1e8).toFixed(2)}億` : '—'} · 539 稅後上限 47.92%（僅娛樂極大化固定回收）。</p>
+      </div>`;
+  }
+
   return `
     <section id="sec-rules" class="term-sec">
       <div class="fold-card">
@@ -886,6 +917,7 @@ function renderRulesSection() {
             <tbody>${covRows}</tbody>
           </table>
         </div>
+        ${evoHtml}
         ${listHtml}
       </div>
     </section>`;
