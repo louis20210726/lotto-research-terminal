@@ -33,7 +33,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-31T13:20:56.942Z",
+          "latestBatchAtUtc": "2026-12-31T20:34:16.831Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckedNfd": 0,
@@ -52,8 +52,8 @@
             },
             "oomao": {
               "ok": true,
-              "count": 383,
-              "latestDate": "2026-12-28"
+              "count": 384,
+              "latestDate": "2026-12-31"
             },
             "lotto8": {
               "ok": true,
@@ -62,8 +62,8 @@
             }
           },
           "consensusCounts": {
-            "quorum_3plus": 22,
-            "quorum_2": 47,
+            "quorum_3plus": 23,
+            "quorum_2": 46,
             "majority_override": 0,
             "single_legacy": 0,
             "split_conflict": 0,
@@ -9393,7 +9393,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-31T13:20:56.942Z",
+          "latestBatchAtUtc": "2026-12-31T20:34:16.831Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckedNfd": 69,
@@ -19668,7 +19668,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2026-12-31T13:20:56.942Z",
+          "latestBatchAtUtc": "2026-12-31T20:34:16.831Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckedNfd": 69,
@@ -19687,8 +19687,8 @@
             },
             "oomao": {
               "ok": true,
-              "count": 1155,
-              "latestDate": "2026-12-30"
+              "count": 1156,
+              "latestDate": "2026-12-31"
             },
             "lotto8": {
               "ok": true,
@@ -19697,13 +19697,13 @@
             },
             "nfd": {
               "ok": true,
-              "count": 315,
-              "latestDate": "2026-12-30"
+              "count": 316,
+              "latestDate": "2026-12-31"
             }
           },
           "consensusCounts": {
-            "quorum_3plus": 68,
-            "quorum_2": 1,
+            "quorum_3plus": 69,
+            "quorum_2": 0,
             "majority_override": 0,
             "single_legacy": 0,
             "split_conflict": 0,
