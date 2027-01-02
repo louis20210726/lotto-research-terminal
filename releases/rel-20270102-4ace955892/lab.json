@@ -33,7 +33,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2027-01-01T21:21:09.516Z",
+          "latestBatchAtUtc": "2027-01-02T06:14:18.027Z",
           "crossCheckedOomao": 382,
           "crossCheckedLotto8": 66,
           "crossCheckedNfd": 0,
@@ -9393,7 +9393,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2027-01-01T21:21:09.516Z",
+          "latestBatchAtUtc": "2027-01-02T06:14:18.027Z",
           "crossCheckedOomao": 423,
           "crossCheckedLotto8": 50,
           "crossCheckedNfd": 69,
@@ -19682,7 +19682,7 @@
           "sourceTypes": [
             "public_archive_cross_verified"
           ],
-          "latestBatchAtUtc": "2027-01-01T21:21:09.516Z",
+          "latestBatchAtUtc": "2027-01-02T06:14:18.027Z",
           "crossCheckedOomao": 1152,
           "crossCheckedLotto8": 53,
           "crossCheckedNfd": 69,
@@ -19711,13 +19711,13 @@
             },
             "nfd": {
               "ok": true,
-              "count": 1,
+              "count": 317,
               "latestDate": "2027-01-01"
             }
           },
           "consensusCounts": {
-            "quorum_3plus": 23,
-            "quorum_2": 46,
+            "quorum_3plus": 69,
+            "quorum_2": 0,
             "majority_override": 0,
             "single_legacy": 0,
             "split_conflict": 0,
